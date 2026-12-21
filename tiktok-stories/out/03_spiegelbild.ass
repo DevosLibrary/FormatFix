@@ -261,8 +261,6 @@ Dialogue: 2,0:02:04.14,0:02:04.88,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fs
 Dialogue: 2,0:02:04.88,0:02:05.31,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Bitte
 Dialogue: 2,0:02:05.31,0:02:05.71,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}hilf
 Dialogue: 2,0:02:05.71,0:02:06.45,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}mir.
-Dialogue: 0,0:00:00.00,0:00:05.70,Num,,0,0,0,,SZENE 1
-Dialogue: 0,0:00:00.00,0:00:05.70,Info,,0,0,0,,Blocky person standing in front of a mirror, the reflection moves differently
 Dialogue: 0,0:00:05.70,0:00:08.28,Num,,0,0,0,,SZENE 2
 Dialogue: 0,0:00:05.70,0:00:08.28,Info,,0,0,0,,Close-up of a mirror reflection waving while the real person stands still
 Dialogue: 0,0:00:08.28,0:00:12.86,Num,,0,0,0,,SZENE 3
