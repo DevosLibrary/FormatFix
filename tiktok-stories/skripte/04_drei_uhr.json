@@ -1,0 +1,122 @@
+{
+ "title": "Um 3 Uhr verschwindet ein Haus",
+ "mood": "Mystery, Cliffhanger",
+ "scenes": [
+  {
+   "text": "In dieser Stadt verschwindet jede Nacht um 3 Uhr ein Haus.",
+   "prompt": "Quiet suburban street at night, one house fading into glowing particles",
+   "clip": null
+  },
+  {
+   "text": "Am Morgen ist da nur noch eine leere Wiese. Als hätte es nie existiert.",
+   "prompt": "Empty green lawn between two houses in the morning",
+   "clip": null
+  },
+  {
+   "text": "Und das Unheimlichste: Niemand erinnert sich, wer darin gewohnt hat.",
+   "prompt": "Neighbors walking past the empty lawn without noticing",
+   "clip": null
+  },
+  {
+   "text": "Niemand. Außer mir.",
+   "prompt": "Blocky boy standing alone at the empty lawn, staring",
+   "clip": null
+  },
+  {
+   "text": "Ich führe ein Heft. Jeder Name, jedes Haus, jedes Gesicht. 347 Einträge.",
+   "prompt": "Notebook full of sketches of houses and faces on a desk under lamplight",
+   "clip": null
+  },
+  {
+   "text": "Meine Mutter sagt, ich soll aufhören. Meine Lehrer sagen, ich erfinde das.",
+   "prompt": "Mother looking worried at the boy across a kitchen table",
+   "clip": null
+  },
+  {
+   "text": "Aber ich weiß, dass in Haus Nummer 12 mein bester Freund Leo gewohnt hat.",
+   "prompt": "Old photo of two blocky boys laughing in front of a house",
+   "clip": null
+  },
+  {
+   "text": "Und letzte Nacht stand in meinem Heft plötzlich ein neuer Name. In meiner Schrift.",
+   "prompt": "Notebook page, new handwriting appearing by itself",
+   "clip": null
+  },
+  {
+   "text": "Mein eigener.",
+   "prompt": "Close-up of the boy's terrified face, lamp flickering",
+   "clip": null
+  },
+  {
+   "text": "Ich hatte bis 3 Uhr Zeit. Es war 23 Uhr.",
+   "prompt": "Digital clock showing 23:00 in red",
+   "clip": null
+  },
+  {
+   "text": "Ich ging zur Wiese, wo Leos Haus gestanden hatte, und grub.",
+   "prompt": "Boy digging with a shovel on the empty lawn at night with a flashlight",
+   "clip": null
+  },
+  {
+   "text": "Einen Meter tief fand ich eine Tür. Aus Holz. Mit Leos Hausnummer drauf.",
+   "prompt": "Wooden door in the ground with a house number 12 on it",
+   "clip": null
+  },
+  {
+   "text": "Dahinter: eine Treppe nach unten. Und eine ganze Stadt. Unter der Stadt.",
+   "prompt": "Boy at the top of stairs revealing a huge underground city",
+   "clip": null
+  },
+  {
+   "text": "Alle verschwundenen Häuser standen hier, in langen Reihen. Mit Licht in den Fenstern.",
+   "prompt": "Rows of houses in an underground cavern with warm lights",
+   "clip": null
+  },
+  {
+   "text": "Und die Leute darin? Sie schliefen. Alle. Seit Jahren.",
+   "prompt": "Through a window, people asleep in chairs covered in dust",
+   "clip": null
+  },
+  {
+   "text": "In der Mitte stand eine riesige Uhr. Die Zeiger standen auf 2 Uhr 58.",
+   "prompt": "Giant clock tower in the middle of the cavern showing 2:58",
+   "clip": null
+  },
+  {
+   "text": "Daneben saß ein Mann im grauen Mantel und schrieb in ein Heft. Genau wie meins.",
+   "prompt": "Tall man in a grey coat writing in a notebook at a desk below the clock",
+   "clip": null
+  },
+  {
+   "text": "Er sah auf. Du bist der Erste, der sich erinnert.",
+   "prompt": "Man in grey coat looking up slowly, face in shadow",
+   "clip": null
+  },
+  {
+   "text": "Dann kann ich dich aufhalten, sagte ich. Und riss die Seite mit meinem Namen heraus.",
+   "prompt": "Boy grabbing the notebook and ripping out a page",
+   "clip": null
+  },
+  {
+   "text": "Die Uhr blieb stehen. Überall gingen Türen auf. Leo kam heraus und umarmte mich.",
+   "prompt": "Doors opening, people waking up, two boys hugging",
+   "clip": null
+  },
+  {
+   "text": "Am nächsten Morgen standen 347 Häuser wieder an ihrem Platz.",
+   "prompt": "Aerial shot of the town at sunrise, all houses back",
+   "clip": null
+  },
+  {
+   "text": "Aber als ich nach Hause kam, war da nur eine leere Wiese.",
+   "prompt": "Boy standing in front of an empty lawn where his house was",
+   "clip": null
+  },
+  {
+   "text": "Und in meinem Heft stand ein neuer Name. Der meiner Mutter.",
+   "prompt": "Notebook page with new handwriting, dark ominous mood",
+   "clip": null
+  }
+ ],
+ "style": "Blocky toy-like 3D game world, characters with cube heads and simple painted faces, bright saturated colors, soft cinematic lighting, vertical 9:16, slow dynamic camera move, no text"
+}

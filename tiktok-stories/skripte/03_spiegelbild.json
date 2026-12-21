@@ -1,0 +1,117 @@
+{
+ "title": "Das Spiegelbild von morgen",
+ "mood": "Grusel, Cliffhanger",
+ "scenes": [
+  {
+   "text": "In dieser Stadt zeigt dir dein Spiegelbild, was du morgen tun wirst.",
+   "prompt": "Blocky person standing in front of a mirror, the reflection moves differently",
+   "clip": null
+  },
+  {
+   "text": "Genau 24 Stunden im Voraus.",
+   "prompt": "Close-up of a mirror reflection waving while the real person stands still",
+   "clip": null
+  },
+  {
+   "text": "Wenn dein Spiegelbild lacht, wird morgen ein guter Tag.",
+   "prompt": "Reflection laughing happily in a sunny bathroom",
+   "clip": null
+  },
+  {
+   "text": "Wenn es weint, bleibst du lieber im Bett.",
+   "prompt": "Reflection crying, real person hiding under a blanket",
+   "clip": null
+  },
+  {
+   "text": "Die Polizei hat an jeder Straße Spiegel. So erwischen sie Diebe, bevor sie überhaupt etwas stehlen.",
+   "prompt": "Street with big mirrors on poles, police officers watching a reflection grabbing a wallet",
+   "clip": null
+  },
+  {
+   "text": "Hier passiert nie etwas Überraschendes. Bis gestern.",
+   "prompt": "Calm evening street, camera slowly pushing toward a house window",
+   "clip": null
+  },
+  {
+   "text": "Ich putzte mir die Zähne, als mein Spiegelbild plötzlich aufhörte, sich zu bewegen.",
+   "prompt": "Blocky boy brushing teeth, his reflection frozen and staring",
+   "clip": null
+  },
+  {
+   "text": "Dann drehte es sich langsam um. Und rannte aus dem Bild.",
+   "prompt": "Reflection turning around and running away into the mirror's depth",
+   "clip": null
+  },
+  {
+   "text": "Ein leerer Spiegel bedeutet nur eins: dass es dich morgen nicht mehr gibt.",
+   "prompt": "Empty mirror showing only the bathroom, boy staring in horror",
+   "clip": null
+  },
+  {
+   "text": "Ich hatte 24 Stunden.",
+   "prompt": "Clock on the wall ticking, dark blue night lighting",
+   "clip": null
+  },
+  {
+   "text": "Ich lief zu jedem Spiegel der Stadt. Schaufenster, Autos, Pfützen. Überall dasselbe: nichts.",
+   "prompt": "Boy running past shop windows at night, none show his reflection",
+   "clip": null
+  },
+  {
+   "text": "Bis ich in einer Gasse eine alte Scherbe fand. Und darin war ich.",
+   "prompt": "Boy kneeling in a dark alley, holding a mirror shard showing his face",
+   "clip": null
+  },
+  {
+   "text": "Mein Spiegelbild hielt einen Zettel hoch: Komm zum alten Spiegelwerk. Allein.",
+   "prompt": "Reflection in the shard holding up a small paper note",
+   "clip": null
+  },
+  {
+   "text": "Das Spiegelwerk ist seit 20 Jahren geschlossen. Niemand geht dorthin.",
+   "prompt": "Abandoned factory with broken windows under a full moon, fog",
+   "clip": null
+  },
+  {
+   "text": "Drinnen standen hunderte Spiegel im Kreis. In jedem ein verschwundener Mensch.",
+   "prompt": "Circle of tall mirrors in a dark hall, a different trapped person in each",
+   "clip": null
+  },
+  {
+   "text": "Sie klopften gegen das Glas. Sie schrien. Aber man hörte nichts.",
+   "prompt": "Trapped people pounding on mirror glass silently",
+   "clip": null
+  },
+  {
+   "text": "Dann trat jemand aus dem Schatten. Ein Junge, der genauso aussah wie ich.",
+   "prompt": "Identical boy stepping out of darkness, slight evil smile",
+   "clip": null
+  },
+  {
+   "text": "Danke, sagte er. Ich warte schon so lange darauf, raus zu dürfen.",
+   "prompt": "Close-up of the double's face, eyes glowing faintly",
+   "clip": null
+  },
+  {
+   "text": "Er war nicht mein Spiegelbild. Ich war seins.",
+   "prompt": "Two identical boys facing each other, camera circling around them",
+   "clip": null
+  },
+  {
+   "text": "Er stieß mich nach hinten. Gegen das Glas. Und das Glas gab nach.",
+   "prompt": "Boy falling backward into a mirror, surface rippling like water",
+   "clip": null
+  },
+  {
+   "text": "Jetzt stehe ich auf der anderen Seite. Und sehe zu, wie er mein Leben lebt.",
+   "prompt": "Boy trapped inside a mirror watching his double hug his mother",
+   "clip": null
+  },
+  {
+   "text": "Wenn du heute in den Spiegel schaust und er sich eine Sekunde zu spät bewegt: Das bin ich. Bitte hilf mir.",
+   "prompt": "Mirror facing the camera, reflection pressing hands against the glass",
+   "clip": null
+  }
+ ],
+ "style": "Blocky toy-like 3D game world, characters with cube heads and simple painted faces, bright saturated colors, soft cinematic lighting, vertical 9:16, slow dynamic camera move, no text"
+}

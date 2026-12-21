@@ -1,0 +1,299 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins ExtraBold,138,&H0000F2FF,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,10,4,2,50,50,470,1
+Style: Info,Poppins ExtraBold,40,&H00C8C8C8,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,90,90,220,1
+Style: Num,Poppins ExtraBold,64,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,90,90,120,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:00.33,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}In
+Dialogue: 2,0:00:00.33,0:00:00.79,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}dieser
+Dialogue: 2,0:00:00.79,0:00:01.22,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Stadt
+Dialogue: 2,0:00:01.22,0:00:01.72,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}bezahlt
+Dialogue: 2,0:00:01.72,0:00:02.08,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}man
+Dialogue: 2,0:00:02.08,0:00:02.51,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}nicht
+Dialogue: 2,0:00:02.51,0:00:02.87,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}mit
+Dialogue: 2,0:00:02.87,0:00:03.65,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Geld.
+Dialogue: 2,0:00:03.65,0:00:04.15,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Sondern
+Dialogue: 2,0:00:04.15,0:00:04.51,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}mit
+Dialogue: 2,0:00:04.51,0:00:05.56,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Erinnerungen.
+Dialogue: 2,0:00:05.71,0:00:06.07,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Ein
+Dialogue: 2,0:00:06.07,0:00:06.47,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Brot
+Dialogue: 2,0:00:06.47,0:00:06.93,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}kostet
+Dialogue: 2,0:00:06.93,0:00:07.29,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}die
+Dialogue: 2,0:00:07.29,0:00:07.89,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Erinnerung
+Dialogue: 2,0:00:07.89,0:00:08.22,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}an
+Dialogue: 2,0:00:08.22,0:00:08.65,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}einen
+Dialogue: 2,0:00:08.65,0:00:09.56,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Dienstag.
+Dialogue: 2,0:00:09.56,0:00:09.92,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Ein
+Dialogue: 2,0:00:09.92,0:00:10.35,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}neues
+Dialogue: 2,0:00:10.35,0:00:10.78,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Handy
+Dialogue: 2,0:00:10.78,0:00:11.25,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}deinen
+Dialogue: 2,0:00:11.25,0:00:11.75,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}zehnten
+Dialogue: 2,0:00:11.75,0:00:12.73,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Geburtstag.
+Dialogue: 2,0:00:12.88,0:00:13.34,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Reiche
+Dialogue: 2,0:00:13.34,0:00:13.77,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Leute
+Dialogue: 2,0:00:13.77,0:00:14.20,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}haben
+Dialogue: 2,0:00:14.20,0:00:14.70,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Tresore
+Dialogue: 2,0:00:14.70,0:00:15.16,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}voller
+Dialogue: 2,0:00:15.16,0:00:15.83,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Erinnerungen
+Dialogue: 2,0:00:15.83,0:00:16.19,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}von
+Dialogue: 2,0:00:16.19,0:00:16.69,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}anderen
+Dialogue: 2,0:00:16.69,0:00:17.60,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Menschen.
+Dialogue: 2,0:00:17.75,0:00:18.11,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Und
+Dialogue: 2,0:00:18.11,0:00:18.89,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Arme?
+Dialogue: 2,0:00:18.89,0:00:19.25,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Die
+Dialogue: 2,0:00:19.25,0:00:19.82,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}vergessen
+Dialogue: 2,0:00:19.82,0:00:20.60,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}irgendwann,
+Dialogue: 2,0:00:20.60,0:00:20.96,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}wer
+Dialogue: 2,0:00:20.96,0:00:21.32,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}sie
+Dialogue: 2,0:00:21.32,0:00:22.10,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}sind.
+Dialogue: 2,0:00:22.25,0:00:22.64,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Mein
+Dialogue: 2,0:00:22.64,0:00:23.07,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Vater
+Dialogue: 2,0:00:23.07,0:00:23.44,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}ist
+Dialogue: 2,0:00:23.44,0:00:23.76,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}so
+Dialogue: 2,0:00:23.76,0:00:24.57,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}einer.
+Dialogue: 2,0:00:24.57,0:00:24.90,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Er
+Dialogue: 2,0:00:24.90,0:00:25.43,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}arbeitet
+Dialogue: 2,0:00:25.43,0:00:25.80,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Tag
+Dialogue: 2,0:00:25.80,0:00:26.16,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}und
+Dialogue: 2,0:00:26.16,0:00:26.77,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Nacht,
+Dialogue: 2,0:00:26.77,0:00:27.20,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}damit
+Dialogue: 2,0:00:27.20,0:00:27.56,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}wir
+Dialogue: 2,0:00:27.56,0:00:27.99,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}etwas
+Dialogue: 2,0:00:27.99,0:00:28.32,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}zu
+Dialogue: 2,0:00:28.32,0:00:28.75,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}essen
+Dialogue: 2,0:00:28.75,0:00:29.56,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}haben.
+Dialogue: 2,0:00:29.71,0:00:30.17,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Letzte
+Dialogue: 2,0:00:30.17,0:00:30.60,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Woche
+Dialogue: 2,0:00:30.60,0:00:31.07,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}fragte
+Dialogue: 2,0:00:31.07,0:00:31.39,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}er
+Dialogue: 2,0:00:31.39,0:00:31.97,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}mich,
+Dialogue: 2,0:00:31.97,0:00:32.33,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}wie
+Dialogue: 2,0:00:32.33,0:00:32.69,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}ich
+Dialogue: 2,0:00:32.69,0:00:33.50,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}heiße.
+Dialogue: 2,0:00:33.65,0:00:33.98,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Er
+Dialogue: 2,0:00:33.98,0:00:34.41,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}hatte
+Dialogue: 2,0:00:34.41,0:00:34.81,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}jede
+Dialogue: 2,0:00:34.81,0:00:35.41,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Erinnerung
+Dialogue: 2,0:00:35.41,0:00:35.74,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}an
+Dialogue: 2,0:00:35.74,0:00:36.13,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}mich
+Dialogue: 2,0:00:36.13,0:00:37.04,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}verkauft.
+Dialogue: 2,0:00:37.04,0:00:37.41,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Für
+Dialogue: 2,0:00:37.41,0:00:38.42,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Medikamente.
+Dialogue: 2,0:00:38.42,0:00:38.78,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Für
+Dialogue: 2,0:00:38.78,0:00:39.21,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}meine
+Dialogue: 2,0:00:39.21,0:00:40.23,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Medikamente.
+Dialogue: 2,0:00:40.38,0:00:40.77,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Aber
+Dialogue: 2,0:00:40.77,0:00:41.20,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}eines
+Dialogue: 2,0:00:41.20,0:00:41.63,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Tages
+Dialogue: 2,0:00:41.63,0:00:42.03,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}fand
+Dialogue: 2,0:00:42.03,0:00:42.39,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}ich
+Dialogue: 2,0:00:42.39,0:00:43.03,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}heraus,
+Dialogue: 2,0:00:43.03,0:00:43.36,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}wo
+Dialogue: 2,0:00:43.36,0:00:43.76,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}alle
+Dialogue: 2,0:00:43.76,0:00:44.43,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Erinnerungen
+Dialogue: 2,0:00:44.43,0:00:45.27,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}landen.
+Dialogue: 2,0:00:45.42,0:00:45.75,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Im
+Dialogue: 2,0:00:45.75,0:00:46.86,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Erinnerungsamt.
+Dialogue: 2,0:00:46.86,0:00:47.23,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Ein
+Dialogue: 2,0:00:47.23,0:00:47.76,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}riesiger
+Dialogue: 2,0:00:47.76,0:00:48.15,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Turm
+Dialogue: 2,0:00:48.15,0:00:48.52,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}aus
+Dialogue: 2,0:00:48.52,0:00:49.09,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Glas,
+Dialogue: 2,0:00:49.09,0:00:49.56,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}mitten
+Dialogue: 2,0:00:49.56,0:00:49.88,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}in
+Dialogue: 2,0:00:49.88,0:00:50.25,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}der
+Dialogue: 2,0:00:50.25,0:00:51.06,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Stadt.
+Dialogue: 2,0:00:51.21,0:00:51.67,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Nachts
+Dialogue: 2,0:00:51.67,0:00:52.17,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}schlich
+Dialogue: 2,0:00:52.17,0:00:52.53,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}ich
+Dialogue: 2,0:00:52.53,0:00:52.96,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}durch
+Dialogue: 2,0:00:52.96,0:00:53.39,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}einen
+Dialogue: 2,0:00:53.39,0:00:54.16,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Lüftungsschacht
+Dialogue: 2,0:00:54.16,0:00:55.00,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}hinein.
+Dialogue: 2,0:00:55.15,0:00:56.03,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Drinnen:
+Dialogue: 2,0:00:56.03,0:00:56.60,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Millionen
+Dialogue: 2,0:00:56.60,0:00:57.20,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}leuchtende
+Dialogue: 2,0:00:57.20,0:00:58.04,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Gläser.
+Dialogue: 2,0:00:58.04,0:00:58.37,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}In
+Dialogue: 2,0:00:58.37,0:00:58.80,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}jedem
+Dialogue: 2,0:00:58.80,0:00:59.16,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}ein
+Dialogue: 2,0:00:59.16,0:00:59.63,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Moment
+Dialogue: 2,0:00:59.63,0:00:59.99,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}aus
+Dialogue: 2,0:00:59.99,0:01:00.35,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}dem
+Dialogue: 2,0:01:00.35,0:01:00.78,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Leben
+Dialogue: 2,0:01:00.78,0:01:01.21,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}eines
+Dialogue: 2,0:01:01.21,0:01:02.12,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Menschen.
+Dialogue: 2,0:01:02.27,0:01:02.63,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Ich
+Dialogue: 2,0:01:02.63,0:01:03.10,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}suchte
+Dialogue: 2,0:01:03.10,0:01:04.11,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}stundenlang.
+Dialogue: 2,0:01:04.11,0:01:04.47,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Bis
+Dialogue: 2,0:01:04.47,0:01:04.84,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}ich
+Dialogue: 2,0:01:04.84,0:01:05.20,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}ein
+Dialogue: 2,0:01:05.20,0:01:05.59,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Glas
+Dialogue: 2,0:01:05.59,0:01:05.96,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}mit
+Dialogue: 2,0:01:05.96,0:01:06.42,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}meinem
+Dialogue: 2,0:01:06.42,0:01:06.85,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Namen
+Dialogue: 2,0:01:06.85,0:01:07.63,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}fand.
+Dialogue: 2,0:01:07.78,0:01:08.59,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Darin:
+Dialogue: 2,0:01:08.59,0:01:08.98,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Mein
+Dialogue: 2,0:01:08.98,0:01:09.59,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Vater,
+Dialogue: 2,0:01:09.59,0:01:09.95,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}wie
+Dialogue: 2,0:01:09.95,0:01:10.28,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}er
+Dialogue: 2,0:01:10.28,0:01:10.64,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}mir
+Dialogue: 2,0:01:10.64,0:01:11.01,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}das
+Dialogue: 2,0:01:11.01,0:01:11.71,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Fahrradfahren
+Dialogue: 2,0:01:11.71,0:01:12.65,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}beibringt.
+Dialogue: 2,0:01:12.80,0:01:13.20,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Doch
+Dialogue: 2,0:01:13.20,0:01:13.60,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}dann
+Dialogue: 2,0:01:13.60,0:01:13.99,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}ging
+Dialogue: 2,0:01:13.99,0:01:14.35,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}der
+Dialogue: 2,0:01:14.35,0:01:14.78,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Alarm
+Dialogue: 2,0:01:14.78,0:01:15.53,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}los.
+Dialogue: 2,0:01:15.53,0:01:15.92,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Rote
+Dialogue: 2,0:01:15.92,0:01:16.60,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Lichter,
+Dialogue: 2,0:01:16.60,0:01:17.10,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}schwere
+Dialogue: 2,0:01:17.10,0:01:18.01,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Schritte.
+Dialogue: 2,0:01:18.16,0:01:18.52,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Die
+Dialogue: 2,0:01:18.52,0:01:19.02,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Wächter
+Dialogue: 2,0:01:19.02,0:01:19.45,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}kamen
+Dialogue: 2,0:01:19.45,0:01:19.81,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}von
+Dialogue: 2,0:01:19.81,0:01:20.24,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}allen
+Dialogue: 2,0:01:20.24,0:01:21.09,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Seiten.
+Dialogue: 2,0:01:21.09,0:01:21.45,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Ich
+Dialogue: 2,0:01:21.45,0:01:21.88,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}hatte
+Dialogue: 2,0:01:21.88,0:01:22.31,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}keine
+Dialogue: 2,0:01:22.31,0:01:22.77,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Chance
+Dialogue: 2,0:01:22.77,0:01:23.10,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}zu
+Dialogue: 2,0:01:23.10,0:01:23.98,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}fliehen.
+Dialogue: 2,0:01:24.13,0:01:24.52,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Also
+Dialogue: 2,0:01:24.52,0:01:24.89,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}tat
+Dialogue: 2,0:01:24.89,0:01:25.25,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}ich
+Dialogue: 2,0:01:25.25,0:01:25.61,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}das
+Dialogue: 2,0:01:25.61,0:01:26.29,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Einzige,
+Dialogue: 2,0:01:26.29,0:01:26.65,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}was
+Dialogue: 2,0:01:26.65,0:01:27.01,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}mir
+Dialogue: 2,0:01:27.01,0:01:27.89,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}einfiel.
+Dialogue: 2,0:01:27.89,0:01:28.25,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Ich
+Dialogue: 2,0:01:28.25,0:01:28.65,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}warf
+Dialogue: 2,0:01:28.65,0:01:29.01,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}das
+Dialogue: 2,0:01:29.01,0:01:29.44,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Regal
+Dialogue: 2,0:01:29.44,0:01:30.15,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}um.
+Dialogue: 2,0:01:30.30,0:01:30.83,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Tausende
+Dialogue: 2,0:01:30.83,0:01:31.29,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Gläser
+Dialogue: 2,0:01:31.29,0:01:32.31,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}zersprangen.
+Dialogue: 2,0:01:32.31,0:01:32.67,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Und
+Dialogue: 2,0:01:32.67,0:01:33.03,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}die
+Dialogue: 2,0:01:33.03,0:01:33.70,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Erinnerungen
+Dialogue: 2,0:01:33.70,0:01:34.16,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}flogen
+Dialogue: 2,0:01:34.16,0:01:34.53,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}wie
+Dialogue: 2,0:01:34.53,0:01:35.19,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Glühwürmchen
+Dialogue: 2,0:01:35.19,0:01:35.56,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}aus
+Dialogue: 2,0:01:35.56,0:01:35.92,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}dem
+Dialogue: 2,0:01:35.92,0:01:36.80,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Fenster.
+Dialogue: 2,0:01:36.95,0:01:37.41,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Zurück
+Dialogue: 2,0:01:37.41,0:01:37.74,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}zu
+Dialogue: 2,0:01:37.74,0:01:38.10,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}den
+Dialogue: 2,0:01:38.10,0:01:38.81,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Menschen,
+Dialogue: 2,0:01:38.81,0:01:39.24,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}denen
+Dialogue: 2,0:01:39.24,0:01:39.60,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}sie
+Dialogue: 2,0:01:39.60,0:01:40.52,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}gehörten.
+Dialogue: 2,0:01:40.67,0:01:40.99,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Am
+Dialogue: 2,0:01:40.99,0:01:41.53,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}nächsten
+Dialogue: 2,0:01:41.53,0:01:41.99,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Morgen
+Dialogue: 2,0:01:41.99,0:01:42.49,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}weinten
+Dialogue: 2,0:01:42.49,0:01:42.99,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}überall
+Dialogue: 2,0:01:42.99,0:01:43.42,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Leute
+Dialogue: 2,0:01:43.42,0:01:43.78,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}auf
+Dialogue: 2,0:01:43.78,0:01:44.14,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}der
+Dialogue: 2,0:01:44.14,0:01:44.98,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Straße.
+Dialogue: 2,0:01:44.98,0:01:45.35,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Sie
+Dialogue: 2,0:01:45.35,0:01:45.95,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}erinnerten
+Dialogue: 2,0:01:45.95,0:01:46.34,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}sich
+Dialogue: 2,0:01:46.34,0:01:47.19,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}wieder.
+Dialogue: 2,0:01:47.34,0:01:47.70,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Ich
+Dialogue: 2,0:01:47.70,0:01:48.16,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}rannte
+Dialogue: 2,0:01:48.16,0:01:48.56,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}nach
+Dialogue: 2,0:01:48.56,0:01:49.37,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Hause.
+Dialogue: 2,0:01:49.37,0:01:49.76,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Mein
+Dialogue: 2,0:01:49.76,0:01:50.19,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Vater
+Dialogue: 2,0:01:50.19,0:01:50.62,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}stand
+Dialogue: 2,0:01:50.62,0:01:50.95,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}in
+Dialogue: 2,0:01:50.95,0:01:51.31,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}der
+Dialogue: 2,0:01:51.31,0:01:52.06,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Tür.
+Dialogue: 2,0:01:52.21,0:01:52.53,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Er
+Dialogue: 2,0:01:52.53,0:01:52.90,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}sah
+Dialogue: 2,0:01:52.90,0:01:53.29,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}mich
+Dialogue: 2,0:01:53.29,0:01:53.62,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}an
+Dialogue: 2,0:01:53.62,0:01:53.98,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}und
+Dialogue: 2,0:01:53.98,0:01:54.41,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}sagte
+Dialogue: 2,0:01:54.41,0:01:54.88,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}meinen
+Dialogue: 2,0:01:54.88,0:01:55.69,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Namen.
+Dialogue: 2,0:01:55.84,0:01:56.23,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Aber
+Dialogue: 2,0:01:56.23,0:01:56.63,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}dann
+Dialogue: 2,0:01:56.63,0:01:57.06,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}sagte
+Dialogue: 2,0:01:57.06,0:01:57.39,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}er
+Dialogue: 2,0:01:57.39,0:01:58.00,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}etwas,
+Dialogue: 2,0:01:58.00,0:01:58.36,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}das
+Dialogue: 2,0:01:58.36,0:01:58.72,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}mir
+Dialogue: 2,0:01:58.72,0:01:59.08,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}das
+Dialogue: 2,0:01:59.08,0:01:59.48,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Blut
+Dialogue: 2,0:01:59.48,0:02:00.04,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}gefrieren
+Dialogue: 2,0:02:00.04,0:02:00.82,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}ließ:
+Dialogue: 2,0:02:00.82,0:02:01.15,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Du
+Dialogue: 2,0:02:01.15,0:02:01.58,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}warst
+Dialogue: 2,0:02:01.58,0:02:02.01,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}nicht
+Dialogue: 2,0:02:02.01,0:02:02.40,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}mein
+Dialogue: 2,0:02:02.40,0:02:02.94,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}einziges
+Dialogue: 2,0:02:02.94,0:02:03.71,Cap,,0,0,0,,{\fscx78\fscy78\t(0,90,\fscx106\fscy106)\t(90,170,\fscx100\fscy100)}Kind.
+Dialogue: 0,0:00:00.00,0:00:05.71,Num,,0,0,0,,SZENE 1
+Dialogue: 0,0:00:00.00,0:00:05.71,Info,,0,0,0,,Blocky customer at a shop counter, a glowing orb floats out of his head into a glass jar
+Dialogue: 0,0:00:05.71,0:00:12.88,Num,,0,0,0,,SZENE 2
+Dialogue: 0,0:00:05.71,0:00:12.88,Info,,0,0,0,,Bakery with price tags showing small glowing orbs instead of money
+Dialogue: 0,0:00:12.88,0:00:17.75,Num,,0,0,0,,SZENE 3
+Dialogue: 0,0:00:12.88,0:00:17.75,Info,,0,0,0,,Giant vault filled with shelves of glowing jars, rich blocky man admiring them
+Dialogue: 0,0:00:17.75,0:00:22.25,Num,,0,0,0,,SZENE 4
+Dialogue: 0,0:00:17.75,0:00:22.25,Info,,0,0,0,,Poor blocky man sitting on a bench staring blankly, empty eyes
+Dialogue: 0,0:00:22.25,0:00:29.71,Num,,0,0,0,,SZENE 5
+Dialogue: 0,0:00:22.25,0:00:29.71,Info,,0,0,0,,Tired blocky father in work clothes coming home late at night
+Dialogue: 0,0:00:29.71,0:00:33.65,Num,,0,0,0,,SZENE 6
+Dialogue: 0,0:00:29.71,0:00:33.65,Info,,0,0,0,,Father looking confused at his child in a small kitchen, close-up on his face
+Dialogue: 0,0:00:33.65,0:00:40.38,Num,,0,0,0,,SZENE 7
+Dialogue: 0,0:00:33.65,0:00:40.38,Info,,0,0,0,,Pharmacy counter, father handing over glowing jars, medicine bottles
+Dialogue: 0,0:00:40.38,0:00:45.42,Num,,0,0,0,,SZENE 8
+Dialogue: 0,0:00:40.38,0:00:45.42,Info,,0,0,0,,Child looking up at the city skyline at night
+Dialogue: 0,0:00:45.42,0:00:51.21,Num,,0,0,0,,SZENE 9
+Dialogue: 0,0:00:45.42,0:00:51.21,Info,,0,0,0,,Enormous glowing glass tower in the city center at night, low angle
+Dialogue: 0,0:00:51.21,0:00:55.15,Num,,0,0,0,,SZENE 10
+Dialogue: 0,0:00:51.21,0:00:55.15,Info,,0,0,0,,Child crawling through a metal air vent with a flashlight
+Dialogue: 0,0:00:55.15,0:01:02.27,Num,,0,0,0,,SZENE 11
+Dialogue: 0,0:00:55.15,0:01:02.27,Info,,0,0,0,,Endless shelves of glowing jars in a huge hall, camera gliding through
+Dialogue: 0,0:01:02.27,0:01:07.78,Num,,0,0,0,,SZENE 12
+Dialogue: 0,0:01:02.27,0:01:07.78,Info,,0,0,0,,Child pulling one jar from a shelf, label visible but unreadable
+Dialogue: 0,0:01:07.78,0:01:12.80,Num,,0,0,0,,SZENE 13
+Dialogue: 0,0:01:07.78,0:01:12.80,Info,,0,0,0,,Inside a glowing jar, a tiny scene of a father teaching a child to ride a bike
+Dialogue: 0,0:01:12.80,0:01:18.16,Num,,0,0,0,,SZENE 14
+Dialogue: 0,0:01:12.80,0:01:18.16,Info,,0,0,0,,Red alarm lights flashing in the hall, shadows of guards approaching
+Dialogue: 0,0:01:18.16,0:01:24.13,Num,,0,0,0,,SZENE 15
+Dialogue: 0,0:01:18.16,0:01:24.13,Info,,0,0,0,,Blocky guards in grey uniforms surrounding the child
+Dialogue: 0,0:01:24.13,0:01:30.30,Num,,0,0,0,,SZENE 16
+Dialogue: 0,0:01:24.13,0:01:30.30,Info,,0,0,0,,Child pushing a giant shelf, it starts tipping over in slow motion
+Dialogue: 0,0:01:30.30,0:01:36.95,Num,,0,0,0,,SZENE 17
+Dialogue: 0,0:01:30.30,0:01:36.95,Info,,0,0,0,,Jars shattering, thousands of glowing orbs swirling out of the tower like fireflies
+Dialogue: 0,0:01:36.95,0:01:40.67,Num,,0,0,0,,SZENE 18
+Dialogue: 0,0:01:36.95,0:01:40.67,Info,,0,0,0,,Glowing orbs flying over the night city into open windows
+Dialogue: 0,0:01:40.67,0:01:47.34,Num,,0,0,0,,SZENE 19
+Dialogue: 0,0:01:40.67,0:01:47.34,Info,,0,0,0,,People hugging and crying happily in the morning street
+Dialogue: 0,0:01:47.34,0:01:52.21,Num,,0,0,0,,SZENE 20
+Dialogue: 0,0:01:47.34,0:01:52.21,Info,,0,0,0,,Child running toward a small house, father standing in the doorway
+Dialogue: 0,0:01:52.21,0:01:55.84,Num,,0,0,0,,SZENE 21
+Dialogue: 0,0:01:52.21,0:01:55.84,Info,,0,0,0,,Father kneeling and hugging the child, warm light
+Dialogue: 0,0:01:55.84,0:02:03.86,Num,,0,0,0,,SZENE 22
+Dialogue: 0,0:01:55.84,0:02:03.86,Info,,0,0,0,,Father's face turning serious, camera slowly zooming in, dark mood
