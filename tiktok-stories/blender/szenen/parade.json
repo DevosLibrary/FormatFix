@@ -1,0 +1,12 @@
+{
+ "sekunden": 5, "ort": "strasse", "zeit": "nacht", "seed": 11,
+ "kamera": {"brennweite": 24, "weg": [[0, 1.2, -5, 2.4], [5, 0.4, -6.5, 2.8]], "blick": [[0, 0, 8, 2.4]]},
+ "figuren": [
+  {"ding": "kuehlschrank", "beine": 0.8, "arme": 1.0, "gesicht": "angry", "weg": [[0, -1.7, 5], [5, -1.7, 0.5]]},
+  {"ding": "klo", "beine": 0.9, "gesicht": "shock", "weg": [[0, 1.5, 4.5], [5, 1.5, 0]], "mitfahrer": {"laune": "happy", "shirt": "#ffc72e"}},
+  {"ding": "banane", "beine": 0.7, "arme": 0.8, "gesicht": "happy", "weg": [[0, 0, 9], [5, 0, 4]]},
+  {"ding": "sofa", "beine": 1.0, "gesicht": "happy", "weg": [[0, -2.6, 11.5], [5, -2.6, 6.5]], "mitfahrer": {"pose": "winken", "hals": 1.5}},
+  {"ding": "auto", "beine": 1.3, "weg": [[0, 2.8, 12], [5, 2.8, 7]]},
+  {"ding": "haus", "beine": 2.2, "beindicke": 0.5, "weg": [[0, 0, 21], [5, 0, 15]]}
+ ]
+}

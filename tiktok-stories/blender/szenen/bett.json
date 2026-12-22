@@ -1,0 +1,10 @@
+{
+ "sekunden": 5, "ort": "platz", "zeit": "abend", "seed": 5,
+ "kamera": {"brennweite": 31, "weg": [[0, 2.2, -1.6, 3.9], [5, 1.8, -5.4, 3.7]], "blick": [[0, 0, 4.7, 1.0], [1.8, 0, 4.3, 1.7], [5, 0, 0.5, 1.7]]},
+ "figuren": [
+  {"ding": "bett", "beine": [[0, 0], [0.6, 0], [1.5, 1.1]], "gesicht": "happy", "weg": [[0, 0, 5], [1.7, 0, 5], [5, 0, 0.6]], "mitfahrer": {"haare": "#d8562a", "shirt": "#ffc72e"}},
+  {"bei": [-3.0, 5.2], "richtung": 215, "pose": "panik", "laune": "shock"},
+  {"bei": [3.3, 7.5], "richtung": 160, "laune": "shock"}
+ ],
+ "passanten": {"anzahl": 16, "bereich": [9, 40], "mitte_frei": 1.6}
+}

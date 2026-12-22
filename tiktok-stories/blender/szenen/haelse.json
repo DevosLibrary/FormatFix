@@ -1,0 +1,8 @@
+{
+ "sekunden": 5, "ort": "platz", "zeit": "tag", "seed": 3,
+ "kamera": {"brennweite": 22, "weg": [[0, 0.4, -3.2, 1.9], [5, 0, -5.5, 2.6]], "blick": [[0, 0, 4, 1.9], [1.2, 0, 4, 2.0], [3.2, 0, 4, 4.6]]},
+ "figuren": [
+  {"bei": [0, 2.4], "shirt": "#2f7bff", "haare": "#3b2314", "laune": "shock", "hals": [[0, 0.06], [1.2, 0.06], [1.6, 0.9], [2.0, 0.7], [3.4, 5.2]], "schwanken": 0.8}
+ ],
+ "passanten": {"anzahl": 18, "bereich": [5, 34], "mitte_frei": 1.0, "hals": [0.06, 6]}
+}
