@@ -11,11 +11,19 @@ Nutzung:
   python3 render.py skripte/01_die_zahl.json --words 2  -> 2 Woerter pro Einblendung
   python3 render.py skripte/01_die_zahl.json --speed 1.1 -> 10 % schneller
 """
-import argparse, json, os, re, subprocess, tempfile
+import argparse, json, os, re, shutil, subprocess, tempfile
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONT_DIR = os.path.join(HERE, "fonts")
+
+
+def ffmpeg():
+    """ffmpeg aus dem System, sonst das mitinstallierte aus imageio-ffmpeg."""
+    if shutil.which("ffmpeg"):
+        return "ffmpeg"
+    import imageio_ffmpeg
+    return imageio_ffmpeg.get_ffmpeg_exe()
 
 
 def word_duration(word, speed):
@@ -89,8 +97,8 @@ def write_srt(path, caps):
             f.write(f"{i}\n{ts_srt(a)} --> {ts_srt(b)}\n{txt}\n\n")
 
 
-def run(cmd):
-    subprocess.run(cmd, check=True)
+def run(cmd, cwd=None):
+    subprocess.run(cmd, check=True, cwd=cwd)
 
 
 def main():
@@ -104,6 +112,7 @@ def main():
     data = json.load(open(a.script, encoding="utf-8"))
     scenes = data["scenes"]
     base = os.path.splitext(os.path.basename(a.script))[0]
+    a.out = os.path.abspath(a.out)
     os.makedirs(a.out, exist_ok=True)
     script_dir = os.path.dirname(os.path.abspath(a.script))
 
@@ -124,24 +133,24 @@ def main():
             seg = os.path.join(tmp, f"s{i:03d}.mp4")
             vf = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},setsar=1"
             if not placeholders[i]:
-                run(["ffmpeg", "-v", "error", "-y", "-stream_loop", "-1", "-i", clip, "-t", f"{dur:.3f}",
+                run([ffmpeg(), "-v", "error", "-y", "-stream_loop", "-1", "-i", clip, "-t", f"{dur:.3f}",
                      "-vf", vf, "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", seg])
             else:
-                run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i",
+                run([ffmpeg(), "-v", "error", "-y", "-f", "lavfi", "-i",
                      f"color=c={palette[i % len(palette)]}:s={W}x{H}:r={FPS}:d={dur:.3f}",
                      "-vf", "vignette=PI/4", "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", seg])
             segs.append(seg)
         lst = os.path.join(tmp, "list.txt")
         open(lst, "w").write("".join(f"file '{s}'\n" for s in segs))
         joined = os.path.join(tmp, "joined.mp4")
-        run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", joined])
+        run([ffmpeg(), "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", joined])
         out = os.path.join(a.out, base + ".mp4")
-        esc = ass.replace("\\", "/").replace(":", r"\:")
-        fd = FONT_DIR.replace(":", r"\:")
-        run(["ffmpeg", "-v", "error", "-y", "-i", joined, "-f", "lavfi", "-i", f"anullsrc=r=44100:cl=stereo",
-             "-vf", f"ass='{esc}':fontsdir='{fd}'", "-t", f"{total:.3f}", "-shortest",
+        # relative Pfade: der Doppelpunkt in "C:" wuerde den Filter zerlegen
+        fd = os.path.relpath(FONT_DIR, a.out).replace(os.sep, "/")
+        run([ffmpeg(), "-v", "error", "-y", "-i", joined, "-f", "lavfi", "-i", f"anullsrc=r=44100:cl=stereo",
+             "-vf", f"ass='{base}.ass':fontsdir='{fd}'", "-t", f"{total:.3f}", "-shortest",
              "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
-             "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", out])
+             "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", out], cwd=a.out)
     n_ph = sum(placeholders)
     print(f"{out}  ({total:.1f}s, {len(caps)} Captions, {n_ph}/{len(scenes)} Szenen als Platzhalter)")
 

@@ -2,7 +2,13 @@
 
 Eine Szene ist eine kurze JSON-Datei. Beispiele: `szenen/bett.json`, `szenen/haelse.json`, `szenen/parade.json`.
 
-## Rendern
+## Windows: per Doppelklick
+
+`RENDERN.bat` doppelklicken. Beim ersten Mal wird alles eingerichtet, danach rendert es jede Szene aus `szenen`,
+die noch nicht im Ordner `fertig` liegt, in 1080x1920 auf der Grafikkarte.
+Nur eine Szene (auch neu) rendern: die JSON-Datei auf `RENDERN.bat` ziehen.
+
+## Rendern per Kommandozeile
 
 Braucht Python 3.13, `ffmpeg` und einmalig `pip install bpy` (Blender als Python-Modul, gratis).
 

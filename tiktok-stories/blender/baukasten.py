@@ -7,12 +7,20 @@
 Alles Animierbare ist entweder eine Zahl oder [[sekunde, wert], [sekunde, wert], ...].
 Uebersicht aller Moeglichkeiten: ANLEITUNG.md
 """
-import argparse, glob, json, math, os, random, subprocess, sys, tempfile
+import argparse, glob, json, math, os, random, shutil, subprocess, sys, tempfile
 import bpy, bmesh
 from mathutils import Vector
 
 FPS = 24
 CAM = None
+
+
+def ffmpeg():
+    """ffmpeg aus dem System, sonst das mitinstallierte aus imageio-ffmpeg."""
+    if shutil.which("ffmpeg"):
+        return "ffmpeg"
+    import imageio_ffmpeg
+    return imageio_ffmpeg.get_ffmpeg_exe()
 
 
 # ------------------------------------------------------------ Material/Mesh
@@ -651,7 +659,7 @@ def main():
                     if any(d.type == t for d in pr.devices):
                         for d in pr.devices:
                             d.use = d.type == t
-                        c.device = "GPU"
+                        c.device, c.denoising_use_gpu = "GPU", True
                         print("GPU:", t)
                         break
                 except TypeError:
@@ -675,7 +683,7 @@ def main():
         else:
             src = ["-framerate", str(FPS), "-i", tmp + "/f_%04d.png"]
             enc = ["-c:v", "libx264", "-crf", "15", "-preset", "slow"]
-        subprocess.run(["ffmpeg", "-v", "error", "-y", *src, "-vf", "format=gbrp," + glow, *enc, a.out], check=True)
+        subprocess.run([ffmpeg(), "-v", "error", "-y", *src, "-vf", "format=gbrp," + glow, *enc, a.out], check=True)
     print("fertig:", a.out)
 
 
