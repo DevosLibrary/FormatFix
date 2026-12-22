@@ -1,0 +1,25 @@
+# scene | chunks: gesprochen=ANZEIGE, @cue markiert Animationspunkte
+hook | @title Hör auf, | deine Dateien | online umzuwandeln.
+hook | Wer das ständig macht, | verschenkt Zeit | und gibt | seine Daten her.
+hook | Und so geht's besser:
+cards | @c1 Angebote, | @c2 Verträge, | @c3 Fotos, | @c4 Sprachaufnahmen.
+cards | All das | laden Leute | bei Online-Konvertern hoch, | und die meisten | fragen sich nie, | wo die Datei | eigentlich landet.
+problem | Das Problem ist: | Sobald sie | auf einem | fremden Server liegt, | hast du sie | nicht mehr | selbst in der Hand.
+hotkey | Also machen wir's | direkt auf | deinem Rechner.
+hotkey | @copy Datei kopieren, | @k1 Steuerung,=STRG, | @k2 Alt, | @k3 Ka drücken,=K DRÜCKEN,
+hotkey | @pick Format anklicken, | @done fertig.
+folder | @fold Die neue Datei | landet direkt | im selben Ordner | wie das Original.
+table | Und das geht mit | @t1 Bildern, | @t2 Videos, | @t3 Musik, | @t4 Peh Deh Eff,=PDF, | @t5 Wörd,=WORD, | @t6 Exel=EXCEL | @t7 und Präsentationen.
+multi | Du brauchst | mehrere Formate? | @m1 Klick sie einfach | @m2 nacheinander an, | @m3 und FormatFix | @m4 arbeitet alles | in einem Rutsch ab.
+setup | Alles, | was du machen musst, | ist einmal entpacken | und starten.
+week | @w Danach | nutzt du es | jeden Tag:
+week | @tag1 Büro, | @tag2 Medien, | @tag3 Privat.
+week | @l1 Das Angebot | als Pe De Eff,=ALS PDF, | @l2 das Video | als Em Pe drei,=ALS MP3, | @l3 das Urlaubsfoto | als Jott Pe Ge.=ALS JPG.
+grid | @g0 Und dabei gibt es | @g1 keinen Upload, | @g2 keine Cloud, | @g3 kein Tracking | @g4 und kein Abo.
+grid | @big Null Uploads,=0 UPLOADS, | jede Woche.
+calc | Was die meisten | unterschätzen:
+calc | Wenn du | @x1 zehn Dateien pro Woche=10 DATEIEN PRO WOCHE | umwandelst | und jedes Mal | @x2 zwei Minuten sparst,=2 MINUTEN SPARST,
+calc | sind das | @x3 zwanzig Minuten=20 MINUTEN | pro Woche.
+calc | @x4 Bei fünfzig Wochen=BEI 50 WOCHEN | sind das | @x5 über sechzehn Stunden=ÜBER 16 STUNDEN | im Jahr.
+list | Gleichzeitig | ist FormatFix | @s1 kostenlos, | @s2 der Quellcode | ist offen, | @s3 es läuft | ohne Internet, | @s4 und deine Daten | bleiben bei dir.
+end | @logo FormatFix. | Kostenlos für Windows.

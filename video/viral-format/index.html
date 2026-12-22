@@ -1,0 +1,90 @@
+<!doctype html><meta charset="utf-8"><title>FormatFix – Erklärvideo</title>
+<style>
+@font-face{font-family:M;font-weight:600;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-600-normal.woff2)}
+@font-face{font-family:M;font-weight:700;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-700-normal.woff2)}
+@font-face{font-family:M;font-weight:800;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-800-normal.woff2)}
+@font-face{font-family:M;font-weight:800;font-style:italic;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-800-italic.woff2)}
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;overflow:hidden;background:#000;color:#fff;font:600 34px M}
+#host,#bg,#ui,#leak{position:absolute;inset:0;width:1080px;height:1920px}
+#bg{background:radial-gradient(1200px 1100px at 100% 100%,#10264f 0,#061331 45%,#01030c 80%,#000)}
+#cap{position:absolute;top:1452px;width:100%;text-align:center;font-size:47px;text-shadow:0 2px 12px #000c,0 0 3px #000}
+#leak{mix-blend-mode:screen;pointer-events:none}
+.s{position:absolute;inset:0;display:none}.c{position:absolute;left:0;right:0;text-align:center}
+.title{top:296px;font-weight:700;font-size:74px;line-height:1.24}
+.win{position:absolute;left:90px;top:470px;width:900px;height:930px;border-radius:26px;background:#f6f5f1;color:#17181c;overflow:hidden;box-shadow:0 30px 80px #000a}
+.dark{background:#080b14;color:#fff;border:2px solid #232b45}
+.keys{position:absolute;left:0;right:0;top:300px;display:flex;justify-content:center;gap:20px}
+.key{height:132px;min-width:132px;padding:0 26px;border-radius:26px;background:#fff;color:#15171f;display:grid;place-items:center;font-weight:700;font-size:44px;box-shadow:0 0 34px #ffffff66}
+.bar{height:78px;border-bottom:2px solid #e2e0d8;display:flex;align-items:center;padding:0 32px;font-size:29px;gap:16px}
+.file{position:absolute;width:236px;height:270px;border-radius:20px;text-align:center;font-size:27px;padding-top:24px}
+.fcard{position:absolute;width:440px;height:150px;border-radius:14px;background:#fff;color:#16181e;display:flex;align-items:center;gap:24px;padding:0 26px;box-shadow:0 14px 34px #000b;font-size:30px;font-weight:700}
+.fcard small{display:block;font-size:22px;color:#6d7280;font-weight:600;margin-top:4px}
+.row{display:grid;grid-template-columns:330px 1fr;padding:0 36px;height:98px;align-items:center;border-top:2px solid #e6e4dd;font-size:30px}
+.row b{font-weight:700}.row span{color:#4a4f5c;font-size:28px}
+.day{position:absolute;top:290px;width:122px;text-align:center;font-size:23px}
+.day .p{height:206px;border-radius:14px;margin-top:10px;border:5px solid transparent;background:#171b2b;position:relative;display:grid;place-items:center;padding-bottom:26px}
+.day .g{position:absolute;left:-5px;right:-5px;bottom:-6px;height:36px;border-radius:0 0 14px 14px;color:#06120b;font-weight:800;font-size:19px;display:grid;place-items:center}
+.big{font-style:italic;font-weight:800;text-shadow:0 0 26px #ffffff70}
+.cell{position:absolute;width:82px;height:82px;border-radius:16px;border:3px solid #39405a}
+.cell i{position:absolute;inset:-3px;border-radius:16px;background:#2f8cf0;display:grid;place-items:center}
+.calc{font-weight:800;font-size:58px}
+</style>
+<canvas id="host" width="1080" height="1920"></canvas><div id="bg"></div><div id="ui"></div><div id="cap"></div><div id="leak"></div>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+<script type="module">
+import {makeHost} from './host.js';
+const D = await (await fetch('out/timing.json')).json(), C = D.cues, $ = s => document.querySelector(s), ui = $('#ui');
+const cl = x => Math.max(0, Math.min(1, x)), ease = x => 1 - (1-cl(x))**3, back = x => { x = cl(x); return 1 + 2.4*(x-1)**3 + 1.4*(x-1)**2; };
+const col = {DOCX:'#2b6cd9',PDF:'#e0352f',JPG:'#e79a16',PNG:'#e79a16',MP3:'#8b46e0',WAV:'#8b46e0',MP4:'#12966a',XLSX:'#1c8f4a',M4A:'#8b46e0'};
+const ico = (k, h = 100) => `<svg viewBox="0 0 80 100" height="${h}" style="display:inline-block;flex:none"><path d="M8 0h44l28 28v64a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8V8a8 8 0 0 1 8-8z" fill="${col[k]}"/><path d="M52 0l28 28H58a6 6 0 0 1-6-6z" fill="#fff6"/><text x="40" y="72" text-anchor="middle" font-family="M" font-weight="800" font-size="${k.length>3?21:25}" fill="#fff">${k}</text></svg>`;
+const check = `<svg viewBox="0 0 24 24" width="46"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const CP = 'M50 150C18 150 4 128 6 106C8 84 24 70 46 70C52 32 78 8 112 8C146 8 170 30 176 64C202 62 224 82 224 108C224 134 206 150 180 150Z';
+const cloud = (id, x, y, w, c, name, big) => `<div data-a="${id}" style="position:absolute;left:${x-w/2}px;top:${y-w*.35}px;width:${w}px"><svg viewBox="-12 -12 254 186" width="${w}" style="display:block;overflow:visible;filter:drop-shadow(0 0 ${big?16:10}px ${c})"><path d="${CP}" fill="#141a28" stroke="${c}" stroke-width="${big?2.6:4}"/></svg><div class="c" style="top:${big?'44%':'42%'};font-weight:700;font-size:${big?34:33}px">${name}<div data-ok="${id}" style="color:#5fe08a;font-size:22px;opacity:0">✓ erstellt</div></div></div>`;
+const scene = (id, h) => ui.insertAdjacentHTML('beforeend', `<div class="s" id="s-${id}">${h}</div>`);
+const L = `<img src="../../assets/icon.png" width="58">`;
+scene('hook', `<div class="c title">Hör auf, deine Dateien<br>online umzuwandeln</div>`);
+scene('cards', [['DOCX','Angebot.docx','Kundendaten',80,250,-2.5],['PDF','Vertrag.pdf','Unterschrift',560,240,2],['JPG','Familie.jpg','Privatfoto',96,430,1.6],['M4A','Memo.m4a','Sprachaufnahme',552,424,-2]].map(([k,n,s,x,y,r],i)=>`<div class="fcard" data-a="c${i+1}" data-r="${r}" style="left:${x}px;top:${y}px">${ico(k,96)}<div>${n}<small>${s}</small></div></div>`).join(''));
+scene('problem', '');
+scene('hotkey', `<div class="keys">${[['k1','Strg'],['k2','Alt'],['k3','K']].map(([a,n])=>`<div class="key" data-a="${a}">${n}</div>`).join('')}</div>
+<div class="win" id="ex"><div class="bar">📁&nbsp; Dokumente</div>${[['DOCX','Angebot.docx',60],['XLSX','Kosten.xlsx',332],['JPG','Logo.jpg',604]].map(([k,n,x],i)=>`<div class="file" ${i?'':'id="sel"'} style="left:${x}px;top:130px">${ico(k,150)}<br>${n}</div>`).join('')}<div id="tip" style="position:absolute;left:60px;top:440px;background:#17181c;color:#fff;border-radius:14px;padding:14px 24px;font-size:30px">Strg + C&nbsp; kopiert</div></div>
+<div class="win dark" id="ff">${cloud('h0',450,470,400,'#ffe34d','Angebot.docx',1)}${cloud('h1',190,220,220,'#3fe0b0','PDF')}${cloud('h2',450,150,220,'#3f8cff','ODT')}${cloud('h3',710,220,220,'#8d45ff','RTF')}${cloud('h4',250,760,220,'#f5f03f','TXT')}${cloud('h5',650,760,220,'#ff6247','HTML')}</div>
+<svg id="cur" viewBox="0 0 24 24" width="76" style="position:absolute;filter:drop-shadow(0 4px 8px #000a)"><path d="M5 2l14 11-6.5.8L16 21l-3 1.3-3.3-7.2L5 19.5z" fill="#fff" stroke="#111" stroke-width="1.3"/></svg>`);
+scene('folder', `<div class="win" data-a="fold" style="left:130px;top:215px;width:820px;height:400px"><div class="bar">📁&nbsp; Dokumente</div><div class="file" style="left:130px;top:104px">${ico('DOCX',150)}<br>Angebot.docx</div><div class="file" id="neu" style="left:450px;top:104px;background:#dff3e6">${ico('PDF',150)}<br>Angebot.pdf</div></div>`);
+scene('table', `<div class="win"><div class="bar" style="height:118px;font-size:42px;font-weight:700">${L}Was FormatFix umwandelt</div><div class="row" style="height:64px;border:0;color:#777"><span>Von</span><span>Nach</span></div>${[['Bilder','PNG, JPG, WEBP, GIF, PDF'],['Videos','MP4, MOV, MKV, GIF, MP3'],['Musik','MP3, WAV, FLAC, MIDI'],['PDF','PNG, JPG, TXT'],['Word ¹','PDF, ODT, TXT, HTML'],['Excel ¹','PDF, CSV, ODS, HTML'],['Präsentationen ¹','PDF, PPTX, ODP']].map((r,i)=>`<div class="row" data-a="t${i+1}"><b>${r[0]}</b><span>${r[1]}</span></div>`).join('')}<div style="position:absolute;bottom:16px;left:36px;font-size:21px;color:#888">¹ mit kostenlosem LibreOffice</div></div>`);
+scene('multi', `<div class="win dark">${cloud('n0',450,450,400,'#ffe34d','Foto.png',1)}${cloud('m1',450,140,220,'#3f8cff','JPG')}${cloud('m2',735,270,220,'#8d45ff','WEBP')}${cloud('m3',735,620,220,'#ff3fb4','GIF')}${cloud('m4',450,740,220,'#ff6247','PDF')}${cloud('n5',165,620,220,'#f5f03f','TIFF')}${cloud('n6',165,270,220,'#3fe0b0','BMP')}<div class="c" id="st" style="bottom:28px;font-size:27px;color:#8e96aa"></div></div>`);
+scene('setup', '');
+const tag = {B:['BÜRO','#4ce08a'],M:['MEDIEN','#4c94ff'],P:['PRIVAT','#ffae3d']};
+scene('week', ['MO DOCX B','DI MP4 M','MI XLSX B','DO MP3 M','FR PDF B','SA JPG P','SO PNG P'].map((d,i)=>{const [n,k,g]=d.split(' ');return `<div class="day" data-d="${i}" style="left:${89+i*130}px">${n}<div class="p" data-g="${g}">${ico(k,96)}<div class="g" style="background:${tag[g][1]}">${tag[g][0]}</div></div></div>`}).join('')
+ + [['l1','BÜRO','Word → PDF','B'],['l2','MEDIEN','Video → MP3','M'],['l3','PRIVAT','Foto → JPG','P']].map(([a,x,y,g],i)=>`<div class="c big" data-a="${a}" style="top:${1190+i*74}px;font-size:52px;text-shadow:0 2px 16px #000,0 0 6px #000"><span style="color:${tag[g][1]}">${x}</span>&nbsp; ${y}</div>`).join(''));
+const days=['MO','DI','MI','DO','FR','SA','SO'];
+scene('grid', `<div class="c" data-a="g0" style="top:300px"><span style="display:inline-flex;align-items:center;gap:20px;background:#fff;color:#14161d;border-radius:26px;padding:14px 44px;font-size:58px;font-weight:700">${L}FormatFix</span></div>${days.map((d,i)=>`<div style="position:absolute;top:520px;left:${372+i*92}px;width:82px;text-align:center;font-size:25px">${d}</div>`).join('')}${['Kein Upload','Keine Cloud','Kein Tracking','Kein Abo'].map((n,r)=>`<div style="position:absolute;left:70px;top:${588+r*96}px;font-size:37px;font-weight:700">${n}</div>`+days.map((_,i)=>`<div class="cell" style="left:${372+i*92}px;top:${570+r*96}px"><i data-r="${r}" data-i="${i}">${check}</i></div>`).join('')).join('')}<div class="c big" data-a="big" style="top:1030px;font-size:104px">0 Uploads<div style="font-size:52px;font-weight:600;font-style:normal">pro Woche</div></div>`);
+scene('calc', `<div class="c calc" style="top:262px"><span data-a="x1">10 Dateien</span> <span data-a="x2">× 2 Min.</span></div><div class="c calc" style="top:344px"><span data-a="x3">= 20 Min.</span> <span data-a="x4">× 50 Wochen</span></div><div class="c calc" data-a="x5" style="top:432px;font-size:80px;color:#4dea8b;text-shadow:0 0 30px #2fd57088">> 16 Std. im Jahr<div style="font-size:26px;color:#aab;text-shadow:none;font-weight:600">Rechenbeispiel</div></div>`);
+scene('list', ['Kostenlos','Quellcode offen','Läuft ohne Internet','Daten bleiben bei dir'].map((x,i)=>`<div class="c big" data-a="s${i+1}" style="top:${262+i*76}px;font-size:58px">${x}</div>`).join(''));
+scene('end', `<div data-a="logo" class="c" style="top:560px"><img src="../../assets/icon.png" width="430"><div style="font-size:112px;font-weight:800">FormatFix</div><div style="display:inline-block;margin-top:46px;border-radius:24px;background:#fff;color:#12141b;padding:22px 46px;font-size:42px;font-weight:700">Kostenlos für Windows</div></div>`);
+const full = new Set(['hotkey','table','multi','grid','end']), low = new Set(['cards','folder']), zoom = {problem:1.07, setup:1.1, calc:.96, list:.93};
+const host = makeHost($('#host')); let lastHost = '';
+const pop = (e, p) => { const k = back(p), r = e.dataset.r || 0; e.style.opacity = cl(p*3); e.style.transform = `translateY(${(1-ease(p))*30}px) scale(${.86+.14*k}) rotate(${r}deg)`; };
+window.seek = t => {
+  let i = D.scenes.findLastIndex(s => s.start <= t + 1e-6); i = Math.max(0, i); const s = D.scenes[i], id = s.id, u = t - s.start;
+  document.querySelectorAll('.s').forEach(e => e.style.display = e.id === 's-'+id ? 'block' : 'none');
+  const box = $('#s-'+id), isFull = full.has(id);
+  box.querySelectorAll('[data-a]').forEach(e => { const c = C[e.dataset.a]; if (c !== undefined && !(id==='multi')) pop(e, (t-c)/.3); });
+  $('#bg').style.display = isFull ? 'block' : 'none'; $('#host').style.display = isFull ? 'none' : 'block';
+  if (!isFull) { const f = Math.min(D.mund.length-1, Math.round(t*30)), m = ((D.mund[f-1]||0)+2*D.mund[f]+(D.mund[f+1]||0))/4; host(t, m, {low: +low.has(id), zoom: (zoom[id]||1)*(1+u*.004), raise: id==='week' ? ease((t-C.tag1)/.4)*(1-.25*Math.sin(t*5)) : id==='list' ? ease((t-C.s1)/.4)*(.8-.2*Math.sin(t*4)) : 0}); }
+  if (id==='hotkey') { const on = t >= C.k3+.25; $('#ex').style.display = on?'none':'block'; $('#ff').style.display = on?'block':'none'; const sel = t>=C.copy; $('#sel').style.background = sel?'#cfe3ff':''; $('#tip').style.opacity = ease((t-C.copy-.3)/.2);
+    if (on) { const p=(t-C.k3-.25); box.querySelectorAll('#ff [data-a]').forEach((e,j)=>pop(e,(p-j*.035)/.25)); }
+    const go = ease((t-C.k3-.45)/.55), x0=300,y0=760,x1=305,y1=735; const cx = on ? 640+(x1-640)*go : 700+(x0-700)*ease(u/1.0), cy = on ? 1180+(y1-1180)*go : 1240+(y0-1240)*ease(u/1.0);
+    $('#cur').style.left=cx+'px'; $('#cur').style.top=cy+'px'; const ck = Math.abs(t-C.done+.1)<.08 ? .8:1; $('#cur').style.transform=`scale(${ck})`; box.querySelector('[data-ok=h1]').style.opacity = +(t>=C.done); }
+  if (id==='folder') pop($('#neu'), (t-C.fold-.7)/.35);
+  if (id==='multi') { let n=['']; ['JPG','WEBP','GIF','PDF'].forEach((k,j)=>{ const on=t>=C['m'+(j+1)]+.1; box.querySelector(`[data-ok=m${j+1}]`).style.opacity=+on; const p=cl((t-C['m'+(j+1)])/.3); box.querySelector(`[data-a=m${j+1}]`).style.transform=`scale(${1+.12*Math.sin(p*Math.PI)})`; if(on)n.push(k); }); $('#st').textContent = n.length>1 ? `Erstellt: Foto.${n.at(-1).toLowerCase()}  ·  ${n.length-1} von 4` : 'Format anklicken'; }
+  if (id==='week') box.querySelectorAll('.day').forEach((e,j)=>{ pop(e,(t-C.w-j*.09)/.3); const p=e.querySelector('.p'),g=p.dataset.g,on=t>=C[{B:'tag1',M:'tag2',P:'tag3'}[g]]; p.style.borderColor=on?tag[g][1]:'transparent'; p.querySelector('.g').style.opacity=+on; });
+  if (id==='grid') box.querySelectorAll('.cell i').forEach(e=>{ const p=cl((t-C['g'+(+e.dataset.r+1)]-e.dataset.i*.06)/.18); e.style.opacity=p; e.style.transform=`scale(${.6+.4*back(p)})`; });
+  if (id==='hook') box.firstChild.style.opacity = 1;
+  const cap = D.caps.findLast(c => c.t <= t + 1e-6) || D.caps[0]; $('#cap').textContent = id==='end' ? '' : cap.text;
+  // Lichtblende an den Schnitten zwischen Moderator und Vollbild
+  let lk = 0, side = 0; D.scenes.forEach((q,j)=>{ if (j && (full.has(q.id)!==full.has(D.scenes[j-1].id))) { const a=1-Math.abs(t-q.start)/.2; if(a>lk){lk=a;side=j%2;} } });
+  $('#leak').style.background = lk>0 ? `radial-gradient(1300px 1500px at ${side?100:0}% 45%,rgba(255,120,50,${lk*.95}),rgba(200,30,50,${lk*.6}) 50%,transparent)` : 'none';
+};
+window.dauer = D.dauer; await document.fonts.ready; await Promise.all([...document.images].map(i=>i.decode())); seek(0); window.ready = true;
+if (location.hash === '#play') { const a = new Audio('out/voice.wav'); document.onclick = () => a.play(); (function f(){ seek(a.currentTime); requestAnimationFrame(f); })(); }
+</script>
