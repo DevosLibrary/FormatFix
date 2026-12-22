@@ -62,3 +62,22 @@ x = links/rechts (Haeuser ab 7), y = Tiefe (Kamera steht bei etwa -5), z = Hoehe
 | `mitfahrer` | eine Figur mit allen Eigenschaften oben; im Bett schlaeft sie |
 
 Neues Ding: in `baukasten.py` eine kleine Funktion aus `box(...)`-Aufrufen schreiben und in `DINGE` eintragen. Beine, Arme, Gesicht und Mitfahrer funktionieren dann automatisch.
+
+## Ganze Folgen
+
+Eine Folge (`../folgen/*.json`) enthaelt pro Szene den Untertitel-Text (`text`) und das Bild (`szene`, Felder wie oben).
+Die Szenenlaenge ergibt sich aus dem Text. `rollen` legt wiederkehrende Figuren fest, `"rolle": "ich"` ruft sie auf.
+
+    python baukasten.py ../folgen/moebel.json --still 0.6 --out storyboard          # ein Bild pro Szene
+    python baukasten.py ../folgen/moebel.json --gpu --res 100 --samples 48 --out ../clips/moebel
+    python ../render.py ../folgen/moebel.json                                       # Untertitel und Schnitt
+
+Fertige Clips werden uebersprungen, ein Abbruch ist also harmlos. Mit `--nur 5 12` nur einzelne Szenen neu rendern.
+
+Dazu gekommen:
+
+- `ort`: auch `zimmer` und `kueche` (dazu `wand`, `licht`, `fenster`)
+- Dinge: `stuhl`, `lampe`, `tisch`, `toaster`, `fernseher`, `schrank`, `matte`, `pfuetze`, `zettel` (mit `text`)
+- `spricht`, `zittern`, `hoehe`, `laune: sad` (mit Traenen); beim Kuehlschrank `tuer` in Grad, beim Haus `gesicht`
+- `groesse` ist animierbar
+- `publikum`: Moebel im Kreis (`anzahl`, `mitte`, `radius`, `reihe`, `winkel`, `dinge`, `laune`)

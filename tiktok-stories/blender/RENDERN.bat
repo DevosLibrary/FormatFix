@@ -29,6 +29,18 @@ if errorlevel 1 goto fehler
 goto ende
 
 :alle
+for %%f in (..\folgen\*.json) do (
+  if exist "fertig\%%~nf.mp4" (
+    echo Folge %%~nf ist schon fertig, wird uebersprungen.
+  ) else (
+    echo.
+    echo === Folge %%~nf ===
+    "%PY%" -W ignore baukasten.py "%%f" --gpu --res 100 --samples 48 --out "..\clips\%%~nf"
+    if errorlevel 1 goto fehler
+    "%PY%" ..\render.py "%%f" --clips "..\clips\%%~nf" --out fertig
+    if errorlevel 1 goto fehler
+  )
+)
 for %%f in (szenen\*.json) do (
   if exist "fertig\%%~nf.mp4" (
     echo %%~nf ist schon fertig, wird uebersprungen.

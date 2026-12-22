@@ -87,7 +87,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     for i, ((a, b), s) in enumerate(zip(scene_times, scenes)):
         if placeholders[i]:
             ev.append(f"Dialogue: 0,{ts_ass(a)},{ts_ass(b)},Num,,0,0,0,,SZENE {i + 1}")
-            ev.append(f"Dialogue: 0,{ts_ass(a)},{ts_ass(b)},Info,,0,0,0,,{clean(s['prompt'])}")
+            ev.append(f"Dialogue: 0,{ts_ass(a)},{ts_ass(b)},Info,,0,0,0,,{clean(s.get('prompt', ''))}")
     open(path, "w", encoding="utf-8").write(head + "\n".join(ev) + "\n")
 
 
@@ -105,12 +105,14 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("script")
     ap.add_argument("--words", type=int, default=1, help="Woerter pro Einblendung (Vorlage: 1)")
-    ap.add_argument("--speed", type=float, default=1.0)
+    ap.add_argument("--speed", type=float, default=None)
     ap.add_argument("--out", default=os.path.join(HERE, "out"))
+    ap.add_argument("--clips", help="Ordner mit 01.mp4, 02.mp4, ... statt der Clips aus dem Skript")
     a = ap.parse_args()
 
     data = json.load(open(a.script, encoding="utf-8"))
     scenes = data["scenes"]
+    a.speed = a.speed or data.get("tempo", 1.0)
     base = os.path.splitext(os.path.basename(a.script))[0]
     a.out = os.path.abspath(a.out)
     os.makedirs(a.out, exist_ok=True)
@@ -118,6 +120,9 @@ def main():
 
     caps, scene_times = build_timeline(scenes, a.words, a.speed)
     total = scene_times[-1][1] + 0.6
+    if a.clips:
+        for i, s in enumerate(scenes, 1):
+            s["clip"] = os.path.join(os.path.abspath(a.clips), f"{i:02d}.mp4")
     clips = [os.path.join(script_dir, s["clip"]) if s.get("clip") else None for s in scenes]
     placeholders = [c is None or not os.path.exists(c) for c in clips]
 
@@ -145,12 +150,14 @@ def main():
         joined = os.path.join(tmp, "joined.mp4")
         run([ffmpeg(), "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", joined])
         out = os.path.join(a.out, base + ".mp4")
+        part = os.path.join(a.out, "_teil_" + base + ".mp4")
         # relative Pfade: der Doppelpunkt in "C:" wuerde den Filter zerlegen
         fd = os.path.relpath(FONT_DIR, a.out).replace(os.sep, "/")
         run([ffmpeg(), "-v", "error", "-y", "-i", joined, "-f", "lavfi", "-i", f"anullsrc=r=44100:cl=stereo",
              "-vf", f"ass='{base}.ass':fontsdir='{fd}'", "-t", f"{total:.3f}", "-shortest",
              "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
-             "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", out], cwd=a.out)
+             "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", part], cwd=a.out)
+        os.replace(part, out)
     n_ph = sum(placeholders)
     print(f"{out}  ({total:.1f}s, {len(caps)} Captions, {n_ph}/{len(scenes)} Szenen als Platzhalter)")
 

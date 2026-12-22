@@ -185,7 +185,7 @@ class Path:
 
 
 # ------------------------------------------------------------ Koerperteile
-def face(parent, w, z, y, mood="neutral", s=1.0):
+def face(parent, w, z, y, mood="neutral", s=1.0, talk=False):
     """Gesicht an der +Y-Seite eines beliebigen Objekts."""
     dark, white = mat("#15151c", 0.2), mat("#ffffff", 0.3)
     for sx in (-1, 1):
@@ -200,8 +200,19 @@ def face(parent, w, z, y, mood="neutral", s=1.0):
             box((0.03 * s, 0.02, 0.04 * s), (x + 0.018 * s, y + 0.012, z + 0.035 * s), white, parent, 0.004)
         if mood == "angry":
             box((0.16 * s, 0.03, 0.035 * s), (x, y, z + 0.13 * s), dark, parent, 0.008, (0, sx * -0.4, 0))
+        if mood == "sad":
+            box((0.16 * s, 0.03, 0.035 * s), (x, y, z + 0.13 * s), dark, parent, 0.008, (0, sx * 0.4, 0))
+            tear = box((0.06 * s, 0.03, 0.1 * s), (x, y + 0.01, z - 0.12 * s), neon("#4db8ff", 0.8), parent, 0.012)
+            drive(tear, "location", 2, f"{z - 0.1 * s:.3f}-((frame*0.05+{sx * 0.25 + 1})%1)*{0.3 * s:.3f}")
     m = z - 0.18 * s
-    if mood == "shock":
+    if talk:
+        o = box((0.2 * s, 0.03, 0.05 * s), (0, y, m - 0.02 * s), dark, parent, 0.008)
+        drive(o, "scale", 2, "1+2*abs(sin(frame*0.55))")
+    elif mood == "sad":
+        box((0.13 * s, 0.03, 0.035 * s), (0, y, m), dark, parent, 0.008)
+        for sx in (-1, 1):
+            box((0.07 * s, 0.03, 0.035 * s), (sx * 0.08 * s, y, m - 0.02 * s), dark, parent, 0.008, (0, sx * 0.7, 0))
+    elif mood == "shock":
         box((0.11 * s, 0.03, 0.13 * s), (0, y, m - 0.02 * s), dark, parent, 0.012)
     elif mood == "happy":
         box((0.17 * s, 0.03, 0.035 * s), (0, y, m - 0.02 * s), dark, parent, 0.008)
@@ -270,7 +281,8 @@ def person(root, a, rng, path):
     box((0.62, 0.6, 0.18), (0, -0.01, 0.54), hair, head, 0.06)
     box((0.62, 0.16, 0.42), (0, -0.24, 0.36), hair, head, 0.05)
     box((0.3, 0.12, 0.12), (rng.choice((-.14, .14)), 0.26, 0.5), hair, head, 0.04)
-    face(head, 0.56, 0.29, 0.272, a.get("laune", rng.choice(["neutral", "happy", "happy"])))
+    face(head, 0.56, 0.29, 0.272, a.get("laune", rng.choice(["neutral", "happy", "happy"])),
+         talk=a.get("spricht", False))
     amp = 0.55
     f, gate = path.gait(leg0, amp)
     for i, sx in enumerate((-1, 1)):
@@ -290,7 +302,7 @@ def person(root, a, rng, path):
         if f and pose != "sit":
             drive(hip, "rotation_euler", 0, wave(f, p + math.pi, amp, gate))
     if "zahl" in a:
-        text(a["zahl"], 0.55, (0, 0, 1.05), neon("#ffffff", 3), head, to_cam=True)
+        text(a["zahl"], 0.55, (0, 0.95, 0.75) if pose == "schlaf" else (0, 0, 1.05), neon("#ffffff", 3), head, to_cam=True)
     return body
 
 
@@ -307,17 +319,29 @@ def _bett(p, a, rng):
         d = box((1.62, 1.6, 0.52), (0, 0.45, 0.72), cloth, p, 0.14)
         box((1.64, 0.3, 0.54), (0, -0.28, 0.73), mat("#ffffff", 0.7), p, 0.12)
         drive(d, "scale", 2, "1+sin(frame*0.12)*0.05")
-    return dict(w=1.5, l=2.4, h=0.72, face=(1.7, 0.45, 1.44), lie=(0, 0.45, 0.62))
+    return dict(w=1.5, l=2.4, h=0.72, face=(1.7, 0.53, 1.44), lie=(0, 0.45, 0.62))
 
 
 def _kuehlschrank(p, a, rng):
-    m = mat(a.get("farbe", "#d9f3ff"), 0.25)
+    m, grip = mat(a.get("farbe", "#d9f3ff"), 0.25), mat("#5b6b80", 0.2)
+    door = node((-0.55, 0.3, 0), p)
+    if "tuer" in a:  # Tuer offen: Winkel in Grad, animierbar
+        box((1.1, 0.75, 2.1), (0, -0.1, 1.05), m, p, 0.08)
+        box((0.92, 0.04, 1.85), (0, 0.27, 1.05), neon("#fff6d8", 2.5), p, 0.01)
+        for z in (0.55, 0.95, 1.35, 1.72):
+            box((0.92, 0.16, 0.04), (0, 0.34, z), mat("#9fb4c8"), p)
+        for x, z, c in ((-0.25, 0.66, "#ff4d5e"), (0.2, 1.05, "#1fc77a"), (-0.1, 1.45, "#ffc72e")):
+            box((0.16, 0.12, 0.2), (x, 0.36, z), mat(c), p)
+        anim(door, "rotation_euler", 2, a["tuer"], math.radians)
+        box((1.1, 0.12, 2.1), (0.55, 0.13, 1.05), m, door, 0.05)
+        box((0.07, 0.09, 0.42), (0.98, 0.23, 1.1), grip, door)
+        return dict(w=0.9, l=0.7, h=2.1, face=None)
     box((1.1, 0.95, 2.1), (0, 0, 1.05), m, p, 0.1)
-    box((1.0, 0.03, 0.025), (0, 0.48, 1.35), mat("#5b6b80"), p)
-    for z in (1.0, 1.68):
-        box((0.07, 0.09, 0.42), (0.42, 0.51, z), mat("#5b6b80", 0.2), p)
+    box((1.0, 0.03, 0.025), (0, 0.48, 1.3), mat("#5b6b80"), p)
+    for z in (0.95, 1.72):
+        box((0.07, 0.09, 0.42), (0.46, 0.51, z), grip, p)
     box((0.9, 0.03, 0.05), (0, 0.48, 0.12), neon("#19e3ff", 4), p)
-    return dict(w=0.9, l=0.7, h=2.1, face=(1.1, 1.72, 0.49))
+    return dict(w=0.9, l=0.7, h=2.1, face=(0.95, 1.72, 0.49))
 
 
 def _sofa(p, a, rng):
@@ -326,7 +350,7 @@ def _sofa(p, a, rng):
     box((2.4, 0.32, 1.1), (0, -0.45, 0.65), m, p, 0.13)
     for sx in (-1, 1):
         box((0.32, 1.05, 0.75), (sx * 1.15, 0, 0.45), m, p, 0.12)
-    return dict(w=2.1, l=0.8, h=0.55, face=(1.6, 0.36, 0.51))
+    return dict(w=2.1, l=0.8, h=0.55, face=(1.5, 0.95, -0.285))
 
 
 def _klo(p, a, rng):
@@ -349,7 +373,7 @@ def _haus(p, a, rng):
         box((0.8, 0.08, 0.8), (sx * 0.95, 1.5, 1.85), neon("#ffd98a", 1.5), p)
         box((0.3, 0.06, 0.34), (sx * 0.95, 1.55, 1.85), mat("#15151c"), p)
     box((3.5, 0.06, 0.06), (0, 1.52, 2.62), neon("#19e3ff", 4), p)
-    return dict(w=2.6, l=2.2, h=4.3, face=None)
+    return dict(w=2.6, l=2.2, h=4.3, face=None if not a.get("gesicht") else (3.2, 1.9, 1.62))
 
 
 def _auto(p, a, rng):
@@ -378,7 +402,78 @@ def _banane(p, a, rng):
     return dict(w=0.35, l=0.3, h=2.7, face=(0.6, 1.5, 0.53))
 
 
-DINGE = dict(bett=_bett, kuehlschrank=_kuehlschrank, sofa=_sofa, klo=_klo, haus=_haus, auto=_auto, banane=_banane)
+def _stuhl(p, a, rng):
+    m = mat(a.get("farbe", "#c98a50"), 0.5)
+    box((0.95, 0.9, 0.16), (0, 0, 0.12), m, p)
+    box((0.95, 0.16, 1.15), (0, -0.4, 0.72), m, p, 0.06)
+    if a.get("haare"):
+        h = mat(a["haare"], 0.5)
+        box((1.0, 0.24, 0.2), (0, -0.4, 1.32), h, p, 0.06)
+        box((0.4, 0.1, 0.16), (0.18, -0.3, 1.2), h, p, 0.04)
+    return dict(w=0.85, l=0.6, h=0.2, top=1.45, face=(0.75, 0.88, -0.31))
+
+
+def _lampe(p, a, rng):
+    box((0.7, 0.7, 0.12), (0, 0, 0.08), mat("#2a2f4a", 0.3), p)
+    box((0.1, 0.1, 1.5), (0, 0, 0.8), mat("#2a2f4a", 0.3), p)
+    box((0.85, 0.85, 0.7), (0, 0, 1.75), neon(a.get("farbe", "#ffcf7a"), 1.6), p, 0.12)
+    return dict(w=0.5, l=0.5, h=2.1, face=(0.75, 1.82, 0.435))
+
+
+def _tisch(p, a, rng):
+    m = mat(a.get("farbe", "#e0a060"), 0.45)
+    box((2.0, 1.2, 0.34), (0, 0, 0.18), m, p, 0.07)
+    return dict(w=1.8, l=1.25, h=0.35, face=(0.9, 0.23, 0.61))
+
+
+def _toaster(p, a, rng):
+    box((0.9, 0.55, 0.65), (0, 0, 0.33), mat(a.get("farbe", "#ff6b6b"), 0.2), p, 0.12)
+    for y in (-0.12, 0.12):
+        t = box((0.55, 0.12, 0.45), (0, y, 0.72), mat("#d9964a", 0.8), p, 0.05)
+        drive(t, "location", 2, f"0.62+0.22*abs(sin(frame*0.16+{y * 5}))")
+    return dict(w=0.6, l=0.4, h=0.7, face=(0.55, 0.42, 0.29))
+
+
+def _fernseher(p, a, rng):
+    box((1.9, 0.35, 1.25), (0, 0, 0.72), mat("#20243c", 0.25), p, 0.08)
+    box((1.68, 0.04, 1.03), (0, 0.17, 0.74), neon(a.get("farbe", "#2f8cff"), 0.9), p, 0.03)
+    return dict(w=1.3, l=0.3, h=1.35, face=(1.0, 0.85, 0.2))
+
+
+def _schrank(p, a, rng):
+    m = mat(a.get("farbe", "#a8683c"), 0.45)
+    box((1.8, 0.8, 2.7), (0, 0, 1.36), m, p, 0.08)
+    box((0.03, 0.03, 2.5), (0, 0.4, 1.36), mat("#5e3820"), p)
+    for sx in (-1, 1):
+        box((0.07, 0.1, 0.35), (sx * 0.14, 0.43, 1.3), mat("#ffd36b", 0.2), p)
+    return dict(w=1.6, l=0.7, h=2.7, face=(1.5, 2.1, 0.41))
+
+
+def _matte(p, a, rng):
+    box((2.4, 1.6, 0.12), (0, 0, 0.06), mat(a.get("farbe", "#b0733f"), 0.9), p, 0.05)
+    up = node((0, 0.12, 0.12), p, (math.radians(90), 0, 0))
+    face(up, 0.8, 0.0, 0.0, a.get("laune", "sad"), 1.6)
+    if a.get("haare"):
+        box((1.0, 0.2, 0.2), (0, -0.62, 0.16), mat(a["haare"], 0.5), p, 0.06)
+    return dict(w=2, l=1, h=0.12, face=None)
+
+
+def _pfuetze(p, a, rng):
+    for sz, loc in (((1.9, 1.3, 0.02), (0, 0, -0.012)), ((1.2, 0.9, 0.02), (0.8, 0.5, -0.014)), ((1.0, 0.85, 0.02), (-0.8, -0.4, -0.016))):
+        box(sz, loc, mat("#4db8ff", 0.03, coat=1.0), p, 0.4, nur_laengs=True)
+    return dict(w=1, l=1, h=0.05, face=None)
+
+
+def _zettel(p, a, rng):
+    box((1.5, 0.05, 1.3), (0, 0, 1.5), mat("#fff6c9", 0.7), p, 0.02)
+    lines = a.get("text", "").split("|")
+    for i, t in enumerate(lines):
+        text(t, 0.24, (0, 0.05, 1.5 + (len(lines) - 1) * 0.16 - i * 0.32), mat("#1c1f33"), p, (math.pi / 2, 0, math.pi))
+    return dict(w=1, l=0.1, h=2.2, face=None)
+
+
+DINGE = dict(stuhl=_stuhl, lampe=_lampe, tisch=_tisch, toaster=_toaster, fernseher=_fernseher, schrank=_schrank,
+             matte=_matte, pfuetze=_pfuetze, zettel=_zettel, bett=_bett, kuehlschrank=_kuehlschrank, sofa=_sofa, klo=_klo, haus=_haus, auto=_auto, banane=_banane)
 
 
 def thing(root, a, rng, path):
@@ -416,7 +511,7 @@ def thing(root, a, rng, path):
             drive(sh, "rotation_euler", 0, wave(0.25, i * math.pi, 0.5))
     if a.get("gesicht") and info["face"]:
         w, z, y = info["face"]
-        face(body, w, z, y, a["gesicht"], 1.0 if w < 0.7 else 1.45)
+        face(body, w, z, y, a["gesicht"], a.get("gesichtgroesse", 1.0 if w < 0.7 else 1.45), a.get("spricht", False))
     m = a.get("mitfahrer")
     if m:
         still = Path([[0, 0, 0]])
@@ -425,14 +520,16 @@ def thing(root, a, rng, path):
             # auf dem Ruecken: Kopf zum Kissen, Gesicht nach oben
             lie = node((info["lie"][0], info["lie"][1], info["lie"][2]), body, (math.radians(72), 0, 0))
             person(lie, dict(m, beine=0.5), rng, still)
-            for i in range(3):  # Zzz
+            for i in range(3 if m["laune"] == "sleep" else 0):  # Zzz
                 z = text("Z", 0.35 + i * 0.13, (0.5 + i * 0.25, -1.0, 1.4 + i * 0.45), neon("#19e3ff", 3), body,
                          to_cam=True)
                 drive(z, "location", 2, f"{1.4 + i * 0.45}+sin(frame*0.12-{i})*0.12")
         else:
             person(node((0, 0.05, info["h"]), body), dict(m, pose=m.get("pose", "sit")), rng, still)
+    if a.get("zittern"):
+        drive(body, "rotation_euler", 1, f"sin(frame*1.4)*{a['zittern']}")
     if a.get("schild"):
-        text(a["schild"], 0.5, (0, 0, info["h"] + 0.9), neon("#ffffff", 3), body, to_cam=True)
+        text(a["schild"], 0.5, (0, 0, info.get("top", info["h"]) + 0.55), neon("#ffffff", 3), body, to_cam=True)
     return body
 
 
@@ -517,6 +614,50 @@ def street(sc, rng, lit):
                 box((0.13, 0.13, 0.17), (t * 6.9, y, 5.0 + 1.3 * t * t), neon(NEONS[i % 4], 5), None, 0.04)
 
 
+def room(sc, rng):
+    """Zimmer oder Kueche ohne Decke und Vorderwand; Rueckwand bei y=5.5, Seiten bei x=+-3.8."""
+    kitchen = sc["ort"] == "kueche"
+    wall = mat(sc.get("wand", "#57c7b8" if kitchen else "#6f7fe0"), 0.8, coat=0.0)
+    if kitchen:
+        a, b = mat("#f4f4f8", 0.25), mat("#8fb8c9", 0.25)
+        for x in range(-4, 4):
+            for y in range(-6, 6):
+                box((0.98, 0.98, 0.2), (x + 0.5, y + 0.5, -0.1), a if (x + y) % 2 else b, None, 0.02)
+    else:
+        for i in range(16):
+            box((0.48, 12, 0.2), (-3.75 + i * 0.5, 0, -0.1), mat(rng.choice(["#c98a55", "#bd7f4b", "#d39660"]), 0.4), None, 0.02)
+        box((3.6, 2.8, 0.06), (0, 0.4, 0.03), mat("#ff7fb0", 0.9, coat=0), None, 0.025)
+    trim = mat("#fdfdff")
+    box((8, 0.3, 5), (0, 5.65, 2.5), wall)
+    for sx in (-1, 1):
+        box((0.3, 12, 5), (sx * 3.95, -0.3, 2.5), wall)
+        box((0.08, 12, 0.3), (sx * 3.78, -0.3, 0.15), trim)
+        box((0.06, 11, 0.06), (sx * 3.77, -0.3, 4.6), neon("#ff3fb4" if sx > 0 else "#19e3ff", 3))
+    box((7.6, 0.08, 0.3), (0, 5.48, 0.15), trim)
+    # Fenster mit Nachthimmel
+    wx = sc.get("fenster", 1.9)
+    box((2.1, 0.12, 2.0), (wx, 5.46, 2.9), trim)
+    box((1.85, 0.12, 1.75), (wx, 5.43, 2.9), neon("#1a2470", 0.8), None, 0.01)
+    box((0.5, 0.06, 0.5), (wx + 0.4, 5.36, 3.25), neon("#fff0c2", 1.4), None, 0.1)
+    for dx, dz in ((-0.6, 0.5), (-0.3, -0.3), (0.1, 0.65), (0.65, -0.5), (-0.7, -0.6)):
+        box((0.05, 0.05, 0.05), (wx + dx, 5.36, 2.9 + dz), neon("#ffffff", 3), None, 0)
+    box((0.08, 0.1, 1.8), (wx, 5.36, 2.9), trim)
+    box((1.9, 0.1, 0.08), (wx, 5.36, 2.9), trim)
+    if kitchen:
+        for i in range(3):
+            x = -3.1 + i * 1.25
+            box((1.2, 0.95, 1.1), (x, 4.95, 0.55), mat("#ff8f6b", 0.4), None, 0.06)
+            box((0.4, 0.06, 0.06), (x, 4.44, 0.85), mat("#5b6b80", 0.2))
+            box((1.2, 0.6, 0.9), (x, 5.15, 3.0), mat("#ffb35c", 0.4), None, 0.06)
+        box((3.9, 1.0, 0.1), (-1.85, 4.93, 1.15), mat("#fdfdff", 0.2))
+    else:
+        box((1.2, 0.06, 1.5), (-2.0, 5.46, 2.9), mat("#1c1f33"), None, 0.02)
+        text("ZZZ", 0.5, (-2.0, 5.4, 2.9), neon("#3dffa2", 2.5), None, (math.pi / 2, 0, 0))
+    li = bpy.data.lights.new("Raumlicht", "AREA")
+    li.energy, li.size, li.color = sc.get("licht", 260), 3.0, rgb("#ffd9a8")
+    link(bpy.data.objects.new("Raumlicht", li), None, (0.5, -1.0, 5.2))
+
+
 def night_sky(rng, lit, mond):
     """Funkelnde Sterne und ein Block-Mond weit hinter der Stadt."""
     def at(az, el, d=220):
@@ -577,16 +718,40 @@ def build(sc):
             anim(o, "location", i, [[p[0], p[i + 1]] for p in pts] if len(pts) > 1 else pts[0][i + 1])
     c = CAM.constraints.new("TRACK_TO")
     c.target, c.track_axis, c.up_axis = ziel, "TRACK_NEGATIVE_Z", "UP_Y"
+    hand = node()  # leichte Handkamera-Bewegung
+    CAM.parent = hand
+    h = k.get("handkamera", 0.025)
+    for i, (f1, f2) in enumerate(((0.11, 0.27), (0.07, 0.19), (0.13, 0.31))):
+        drive(hand, "location", i, f"{h}*(sin(frame*{f1}+{i})+0.6*sin(frame*{f2}+{i * 2}))")
 
     cd.clip_end = 1000
-    street(sc, rng, lit)
-    if lit:
+    innen = sc.get("ort") in ("zimmer", "kueche")
+    (room(sc, rng) if innen else street(sc, rng, lit))
+    if lit and not innen:
         night_sky(random.Random(sc.get("seed", 1)), lit, sc.get("mond", [9, 31]))
-    for a in sc.get("figuren", []):
+    pub = sc.get("publikum")  # Moebel im Kreis, alle schauen zur Mitte
+    if pub:
+        mx, my = pub["mitte"]
+        for i in range(pub["anzahl"]):
+            w = math.radians(pub.get("winkel", [0, 360])[0] + (i + 0.5) / pub["anzahl"] * (
+                pub.get("winkel", [0, 360])[1] - pub.get("winkel", [0, 360])[0]))
+            r = rng.uniform(*pub["radius"]) + (i % 2) * pub.get("reihe", 0)
+            sc.setdefault("_mehr", []).append(dict(
+                ding=pub["dinge"][i % len(pub["dinge"])], bei=[mx + r * math.sin(w), my + r * math.cos(w)],
+                richtung=math.degrees(-w) + 180, beine=0.8, gesicht=rng.choice(pub.get("laune", ["neutral"])),
+                zittern=pub.get("zittern", 0), farbe=rng.choice(SHIRTS + WALLS)))
+    rollen = sc.get("rollen", {})
+    voll = lambda d: dict(rollen.get(d.get("rolle"), {}), **d)
+    for a in sc.get("figuren", []) + sc.pop("_mehr", []):
+        a = voll(a)
+        if a.get("mitfahrer"):
+            a["mitfahrer"] = voll(a["mitfahrer"])
         path = Path(a.get("weg", [[0, *a.get("bei", [0, 0])]]))
         root = node()
         path.apply(root, a.get("richtung", None if len(path.p) > 1 else 180))
-        root.scale = (a.get("groesse", 1),) * 3
+        for i in range(3):
+            anim(root, "scale", i, a.get("groesse", 1))
+        root.location[2] = a.get("hoehe", 0)
         (thing if "ding" in a else person)(root, a, rng, path)
     # Passanten: Werte als [min, max] werden pro Person gewuerfelt
     cr = sc.get("passanten", {})
@@ -614,26 +779,14 @@ def build(sc):
 
 # ------------------------------------------------------------ Rendern
 GLOW = ("split[a][b];[b]curves=all='0/0 0.66/0 1/1',gblur=sigma={s}[g];"
-        "[a][g]blend=all_mode=screen:all_opacity=0.55,vignette=PI/8,format=yuv420p")
+        "[a][g]blend=all_mode=screen:all_opacity=0.55,vignette=PI/8,crop=trunc(iw/2)*2:trunc(ih/2)*2,format=yuv420p")
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("szene")
-    ap.add_argument("--out", required=True)
-    ap.add_argument("--still", type=float, help="nur ein Bild bei dieser Sekunde")
-    ap.add_argument("--res", type=int, default=50, help="Prozent von 1080x1920")
-    ap.add_argument("--samples", type=int, default=8)
-    ap.add_argument("--gpu", action="store_true")
-    ap.add_argument("--engine", choices=["CYCLES", "EEVEE"], default="CYCLES")
-    ap.add_argument("--blend", help="Szene zusaetzlich als .blend speichern")
-    a = ap.parse_args()
-    a.out = os.path.abspath(a.out)
-    sc = json.load(open(a.szene, encoding="utf-8"))
-    s = build(sc)
+def setup(s, a, sc):
     r = s.render
     r.resolution_x, r.resolution_y, r.resolution_percentage = 1080, 1920, a.res
     r.use_persistent_data = True
+    r.image_settings.file_format = "PNG"
     if sc.get("zeit", "tag") == "tag":  # knallig
         s.view_settings.view_transform = "Standard"
         s.view_settings.look = "Medium High Contrast"
@@ -643,48 +796,85 @@ def main():
         s.view_settings.exposure = 0.75
     if a.engine == "EEVEE":
         r.engine = "BLENDER_EEVEE"
-    else:
-        r.engine = "CYCLES"
-        c = s.cycles
-        c.samples, c.use_denoising, c.max_bounces, c.diffuse_bounces, c.glossy_bounces = a.samples, True, 4, 2, 2
-        c.sample_clamp_indirect = 4
-        if a.samples <= 16:  # Vorschau: schneller Entrauscher
-            c.denoising_quality = c.denoising_prefilter = "FAST"
-        if a.gpu:
-            pr = bpy.context.preferences.addons["cycles"].preferences
-            for t in ("OPTIX", "CUDA", "HIP", "METAL", "ONEAPI"):
-                try:
-                    pr.compute_device_type = t
-                    pr.get_devices()
-                    if any(d.type == t for d in pr.devices):
-                        for d in pr.devices:
-                            d.use = d.type == t
-                        c.device, c.denoising_use_gpu = "GPU", True
-                        print("GPU:", t)
-                        break
-                except TypeError:
-                    continue
-            else:
-                sys.exit("Keine passende Grafikkarte gefunden - ohne --gpu starten.")
+        return
+    r.engine = "CYCLES"
+    c = s.cycles
+    c.samples, c.use_denoising, c.max_bounces, c.diffuse_bounces, c.glossy_bounces = a.samples, True, 4, 2, 2
+    c.sample_clamp_indirect = 4
+    if a.samples <= 16:  # Vorschau: schneller Entrauscher
+        c.denoising_quality = c.denoising_prefilter = "FAST"
+    if a.gpu:
+        pr = bpy.context.preferences.addons["cycles"].preferences
+        for t in ("OPTIX", "CUDA", "HIP", "METAL", "ONEAPI"):
+            try:
+                pr.compute_device_type = t
+                pr.get_devices()
+            except TypeError:
+                continue
+            if any(d.type == t for d in pr.devices):
+                for d in pr.devices:
+                    d.use = d.type == t
+                c.device, c.denoising_use_gpu = "GPU", True
+                print("GPU:", t)
+                return
+        sys.exit("Keine passende Grafikkarte gefunden - ohne --gpu starten.")
+
+
+def render(sc, a, out, still=None):
+    s = build(sc)
+    setup(s, a, sc)
     if a.blend:
         bpy.ops.wm.save_as_mainfile(filepath=os.path.abspath(a.blend))
     glow = GLOW.format(s=round(16 * a.res / 100, 1))
     with tempfile.TemporaryDirectory() as tmp:
-        r.image_settings.file_format = "PNG"
-        r.filepath = os.path.join(tmp, "f_")
-        if a.still is not None:
-            s.frame_start = s.frame_end = int(a.still * FPS) + 1
-        else:
-            s.frame_start, s.frame_end = 1, int(round(sc["sekunden"] * FPS))
+        s.render.filepath = os.path.join(tmp, "f_")
+        s.frame_start, s.frame_end = 1, int(math.ceil(sc["sekunden"] * FPS))
+        if still is not None:
+            s.frame_start = s.frame_end = int(still * FPS) + 1
         bpy.ops.render.render(animation=True)
-        if a.still is not None:
+        if still is not None:
             src = ["-i", glob.glob(tmp + "/f_*.png")[0], "-frames:v", "1"]
             enc, glow = [], glow.replace("yuv420p", "rgb24")
         else:
             src = ["-framerate", str(FPS), "-i", tmp + "/f_%04d.png"]
             enc = ["-c:v", "libx264", "-crf", "15", "-preset", "slow"]
-        subprocess.run([ffmpeg(), "-v", "error", "-y", *src, "-vf", "format=gbrp," + glow, *enc, a.out], check=True)
-    print("fertig:", a.out)
+        # erst fertig schreiben, dann umbenennen: ein Abbruch hinterlaesst keinen halben Clip
+        part = os.path.join(os.path.dirname(out), "_teil_" + os.path.basename(out))
+        subprocess.run([ffmpeg(), "-v", "error", "-y", *src, "-vf", "format=gbrp," + glow, *enc, part], check=True)
+        os.replace(part, out)
+    print("fertig:", out, flush=True)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("szene", help="Szene aus szenen/ oder ganze Folge aus folgen/")
+    ap.add_argument("--out", required=True, help="Datei; bei einer Folge der Ordner fuer die Clips")
+    ap.add_argument("--still", type=float, help="nur ein Bild bei dieser Sekunde (Folge: Anteil 0-1 je Szene)")
+    ap.add_argument("--nur", type=int, nargs="+", help="Folge: nur diese Szenennummern")
+    ap.add_argument("--res", type=int, default=50, help="Prozent von 1080x1920")
+    ap.add_argument("--samples", type=int, default=8)
+    ap.add_argument("--gpu", action="store_true")
+    ap.add_argument("--engine", choices=["CYCLES", "EEVEE"], default="CYCLES")
+    ap.add_argument("--blend", help="Szene zusaetzlich als .blend speichern")
+    a = ap.parse_args()
+    a.out = os.path.abspath(a.out)
+    d = json.load(open(a.szene, encoding="utf-8"))
+    if "scenes" not in d:
+        os.makedirs(os.path.dirname(a.out), exist_ok=True)
+        return render(d, a, a.out, a.still)
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+    from render import build_timeline
+    zeiten = build_timeline(d["scenes"], 1, d.get("tempo", 1.0))[1]
+    os.makedirs(a.out, exist_ok=True)
+    for i, (sc, (t0, t1)) in enumerate(zip(d["scenes"], zeiten), 1):
+        out = os.path.join(a.out, f"{i:02d}." + ("mp4" if a.still is None else "png"))
+        if (a.nur and i not in a.nur) or (not a.nur and os.path.exists(out)):
+            continue
+        dauer = t1 - t0 + (0.6 if i == len(zeiten) else 0)
+        spec = dict(d.get("standard", {}), **sc["szene"], sekunden=dauer, rollen=d.get("rollen", {}))
+        spec.setdefault("seed", i)
+        print(f"Szene {i}/{len(zeiten)}: {dauer:.1f} s", flush=True)
+        render(spec, a, out, None if a.still is None else a.still * dauer)
 
 
 if __name__ == "__main__":

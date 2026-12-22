@@ -1,0 +1,2286 @@
+{
+ "title": "Nachts wachen die Möbel auf",
+ "mood": "absurd, lustig, mit Herz und Twist",
+ "tempo": 1.12,
+ "standard": {
+  "zeit": "nacht"
+ },
+ "rollen": {
+  "ich": {
+   "haare": "#d8562a",
+   "shirt": "#ffc72e",
+   "hose": "#24398a",
+   "haut": "#ffd9b0"
+  },
+  "kuehli": {
+   "ding": "kuehlschrank",
+   "beine": 0.8,
+   "arme": 1.0,
+   "gesicht": "angry"
+  },
+  "bett": {
+   "ding": "bett",
+   "farbe": "#3a6bff"
+  },
+  "kevin": {
+   "haare": "#17141c",
+   "farbe": "#1fc77a"
+  }
+ },
+ "scenes": [
+  {
+   "text": "In dieser Stadt wachen nachts um drei die Möbel auf.",
+   "clip": "../clips/moebel/01.mp4",
+   "szene": {
+    "ort": "strasse",
+    "seed": 11,
+    "kamera": {
+     "brennweite": 24,
+     "weg": [
+      [
+       0,
+       -2.5,
+       -12,
+       12
+      ],
+      [
+       2.4,
+       0.3,
+       -7,
+       2.4
+      ],
+      [
+       4.1,
+       0.2,
+       -6.4,
+       2.2
+      ]
+     ],
+     "blick": [
+      [
+       0,
+       0,
+       14,
+       5
+      ],
+      [
+       2.4,
+       0,
+       6,
+       2.0
+      ]
+     ]
+    },
+    "figuren": [
+     {
+      "ding": "sofa",
+      "beine": [
+       [
+        0,
+        0
+       ],
+       [
+        0.5,
+        0
+       ],
+       [
+        1.1,
+        0.9
+       ]
+      ],
+      "gesicht": "happy",
+      "weg": [
+       [
+        0,
+        -2.2,
+        4
+       ],
+       [
+        1.2,
+        -2.2,
+        4
+       ],
+       [
+        5,
+        -2.2,
+        0
+       ]
+      ]
+     },
+     {
+      "ding": "lampe",
+      "beine": [
+       [
+        0,
+        0
+       ],
+       [
+        0.3,
+        0
+       ],
+       [
+        0.9,
+        0.9
+       ]
+      ],
+      "arme": 0.8,
+      "gesicht": "happy",
+      "weg": [
+       [
+        0,
+        0.1,
+        5
+       ],
+       [
+        1,
+        0.1,
+        5
+       ],
+       [
+        5,
+        0.1,
+        0.5
+       ]
+      ]
+     },
+     {
+      "ding": "fernseher",
+      "beine": [
+       [
+        0,
+        0
+       ],
+       [
+        0.7,
+        0
+       ],
+       [
+        1.3,
+        1.0
+       ]
+      ],
+      "gesicht": "neutral",
+      "weg": [
+       [
+        0,
+        2.3,
+        5
+       ],
+       [
+        1.4,
+        2.3,
+        5
+       ],
+       [
+        5,
+        2.3,
+        1
+       ]
+      ]
+     },
+     {
+      "ding": "schrank",
+      "beine": [
+       [
+        0,
+        0
+       ],
+       [
+        0.9,
+        0
+       ],
+       [
+        1.5,
+        1.1
+       ]
+      ],
+      "gesicht": "happy",
+      "weg": [
+       [
+        0,
+        -1.3,
+        11
+       ],
+       [
+        1.6,
+        -1.3,
+        11
+       ],
+       [
+        5,
+        -1.3,
+        7
+       ]
+      ]
+     },
+     {
+      "ding": "tisch",
+      "beine": 1.0,
+      "gesicht": "happy",
+      "weg": [
+       [
+        0,
+        2,
+        13
+       ],
+       [
+        5,
+        2,
+        7
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "text": "Tische gehen joggen. Toaster gehen feiern. Und Toiletten treffen sich heimlich am Brunnen.",
+   "clip": "../clips/moebel/02.mp4",
+   "szene": {
+    "ort": "platz",
+    "seed": 4,
+    "kamera": {
+     "brennweite": 26,
+     "weg": [
+      [
+       0,
+       -4.2,
+       -1.5,
+       1.3
+      ],
+      [
+       6.4,
+       3.6,
+       -3.2,
+       3.2
+      ]
+     ],
+     "blick": [
+      [
+       0,
+       0,
+       3.5,
+       1.4
+      ],
+      [
+       6.4,
+       0,
+       5,
+       1.4
+      ]
+     ]
+    },
+    "figuren": [
+     {
+      "ding": "tisch",
+      "beine": 0.9,
+      "gesicht": "happy",
+      "weg": [
+       [
+        0,
+        -6,
+        4
+       ],
+       [
+        6,
+        7,
+        4
+       ]
+      ]
+     },
+     {
+      "ding": "toaster",
+      "beine": 0.7,
+      "arme": 0.6,
+      "gesicht": "happy",
+      "bei": [
+       -1.3,
+       2.2
+      ],
+      "zittern": 0.18
+     },
+     {
+      "ding": "toaster",
+      "beine": 0.7,
+      "arme": 0.6,
+      "gesicht": "happy",
+      "bei": [
+       0.1,
+       2.7
+      ],
+      "zittern": 0.18,
+      "farbe": "#28d3f0"
+     },
+     {
+      "ding": "toaster",
+      "beine": 0.7,
+      "arme": 0.6,
+      "gesicht": "happy",
+      "bei": [
+       1.4,
+       2.2
+      ],
+      "zittern": 0.18,
+      "farbe": "#9a55ff"
+     },
+     {
+      "ding": "klo",
+      "beine": 0.8,
+      "gesicht": "happy",
+      "bei": [
+       -1.6,
+       8
+      ],
+      "richtung": 215,
+      "spricht": true
+     },
+     {
+      "ding": "klo",
+      "beine": 0.8,
+      "gesicht": "shock",
+      "bei": [
+       1.4,
+       8
+      ],
+      "richtung": 140
+     },
+     {
+      "ding": "klo",
+      "beine": 0.8,
+      "gesicht": "happy",
+      "bei": [
+       0,
+       9.2
+      ],
+      "spricht": true
+     }
+    ]
+   }
+  },
+  {
+   "text": "Deshalb gibt es bei uns eine Regel: Um drei Uhr schläfst du.",
+   "clip": "../clips/moebel/03.mp4",
+   "szene": {
+    "ort": "zimmer",
+    "seed": 2,
+    "kamera": {
+     "brennweite": 27,
+     "weg": [
+      [
+       0,
+       1.9,
+       3.4,
+       3.1
+      ],
+      [
+       2.6,
+       1.8,
+       -3.8,
+       3.6
+      ],
+      [
+       5,
+       1.0,
+       -4.6,
+       3.2
+      ]
+     ],
+     "blick": [
+      [
+       0,
+       1.9,
+       5.4,
+       2.95
+      ],
+      [
+       1.4,
+       0.6,
+       3.4,
+       2.0
+      ],
+      [
+       2.8,
+       -0.2,
+       1.5,
+       1.0
+      ]
+     ]
+    },
+    "figuren": [
+     {
+      "rolle": "bett",
+      "bei": [
+       -0.4,
+       1.6
+      ],
+      "gesicht": null,
+      "beine": 0,
+      "mitfahrer": {
+       "rolle": "ich"
+      }
+     },
+     {
+      "ding": "lampe",
+      "bei": [
+       2.5,
+       3.4
+      ]
+     },
+     {
+      "ding": "schrank",
+      "bei": [
+       -2.7,
+       4.7
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "text": "Wer wach bleibt, den verwandeln sie in ein Möbelstück.",
+   "clip": "../clips/moebel/04.mp4",
+   "szene": {
+    "ort": "strasse",
+    "seed": 6,
+    "kamera": {
+     "brennweite": 24,
+     "weg": [
+      [
+       0,
+       -3.0,
+       -3.5,
+       0.8
+      ],
+      [
+       4.1,
+       1.8,
+       -3.0,
+       2.2
+      ]
+     ],
+     "blick": [
+      [
+       0,
+       0,
+       3,
+       1.7
+      ]
+     ]
+    },
+    "figuren": [
+     {
+      "bei": [
+       0,
+       2.2
+      ],
+      "shirt": "#1fc77a",
+      "haare": "#17141c",
+      "pose": "panik",
+      "laune": "shock"
+     },
+     {
+      "ding": "schrank",
+      "beine": 0.9,
+      "arme": 1.0,
+      "gesicht": "angry",
+      "weg": [
+       [
+        0,
+        -3.2,
+        6.5
+       ],
+       [
+        4,
+        -1.5,
+        3.8
+       ]
+      ],
+      "richtung": 205
+     },
+     {
+      "ding": "fernseher",
+      "beine": 1.0,
+      "arme": 0.9,
+      "gesicht": "angry",
+      "weg": [
+       [
+        0,
+        3.4,
+        6.5
+       ],
+       [
+        4,
+        1.8,
+        3.6
+       ]
+      ],
+      "richtung": 150
+     },
+     {
+      "ding": "sofa",
+      "beine": 0.9,
+      "gesicht": "angry",
+      "weg": [
+       [
+        0,
+        0,
+        9
+       ],
+       [
+        4,
+        0,
+        5.4
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "text": "Mein Nachbar Kevin war einmal zu lange am Handy. Heute ist er ein Stuhl.",
+   "clip": "../clips/moebel/05.mp4",
+   "szene": {
+    "ort": "zimmer",
+    "seed": 3,
+    "wand": "#e58a5b",
+    "kamera": {
+     "brennweite": 27,
+     "weg": [
+      [
+       0,
+       -1.6,
+       -3.0,
+       3.6
+      ],
+      [
+       2.2,
+       0.3,
+       -1.9,
+       1.5
+      ],
+      [
+       5.8,
+       0.1,
+       -0.9,
+       1.35
+      ]
+     ],
+     "blick": [
+      [
+       0,
+       0,
+       2.2,
+       1.6
+      ],
+      [
+       2.2,
+       0,
+       2.2,
+       1.05
+      ]
+     ]
+    },
+    "figuren": [
+     {
+      "ding": "stuhl",
+      "rolle": "kevin",
+      "bei": [
+       0,
+       2.2
+      ],
+      "beine": 0.55,
+      "gesicht": "sad",
+      "schild": "KEVIN",
+      "zittern": 0.02
+     },
+     {
+      "ding": "tisch",
+      "bei": [
+       -2.3,
+       4.2
+      ],
+      "beine": 0.7
+     },
+     {
+      "ding": "lampe",
+      "bei": [
+       2.7,
+       4.4
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "text": "Ich habe mich immer daran gehalten. Bis gestern.",
+   "clip": "../clips/moebel/06.mp4",
+   "szene": {
+    "ort": "zimmer",
+    "seed": 2,
+    "licht": 150,
+    "kamera": {
+     "brennweite": 28,
+     "weg": [
+      [
+       0,
+       -0.4,
+       -3.0,
+       3.6
+      ],
+      [
+       3.5,
+       -0.4,
+       -1.6,
+       3.3
+      ]
+     ],
+     "blick": [
+      [
+       0,
+       -0.4,
+       2.2,
+       0.9
+      ]
+     ]
+    },
+    "figuren": [
+     {
+      "rolle": "bett",
+      "bei": [
+       -0.4,
+       1.6
+      ],
+      "gesicht": "happy",
+      "beine": [
+       [
+        0,
+        0
+       ],
+       [
+        1.8,
+        0
+       ],
+       [
+        2.6,
+        0.5
+       ]
+      ],
+      "zittern": 0.012,
+      "mitfahrer": {
+       "rolle": "ich"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "text": "Da wachte ich auf, und mein Zimmer war weg.",
+   "clip": "../clips/moebel/07.mp4",
+   "szene": {
+    "ort": "platz",
+    "seed": 5,
+    "kamera": {
+     "brennweite": 26,
+     "weg": [
+      [
+       0,
+       0.25,
+       0.9,
+       3.5
+      ],
+      [
+       1.2,
+       0.3,
+       0.2,
+       3.6
+      ],
+      [
+       3.7,
+       1.2,
+       -7.5,
+       7.0
+      ]
+     ],
+     "blick": [
+      [
+       0,
+       0,
+       4.4,
+       2.2
+      ],
+      [
+       1.2,
+       0,
+       3.6,
+       2.1
+      ],
+      [
+       3.7,
+       0,
+       4,
+       0.6
+      ]
+     ]
+    },
+    "figuren": [
+     {
+      "rolle": "bett",
+      "beine": 1.1,
+      "gesicht": "happy",
+      "weg": [
+       [
+        0,
+        0,
+        3.6
+       ],
+       [
+        4,
+        0,
+        1.6
+       ]
+      ],
+      "mitfahrer": {
+       "rolle": "ich",
+       "laune": "shock"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "text": "Mein Bett lief mit mir mitten durch die Stadt.",
+   "clip": "../clips/moebel/08.mp4",
+   "szene": {
+    "ort": "strasse",
+    "seed": 8,
+    "kamera": {
+     "brennweite": 24,
+     "weg": [
+      [
+       0,
+       4.6,
+       -1.5,
+       1.0
+      ],
+      [
+       3.7,
+       -2.6,
+       -4.5,
+       3.0
+      ]
+     ],
+     "blick": [
+      [
+       0,
+       0,
+       6.4,
+       1.6
+      ],
+      [
+       3.7,
+       0,
+       2.4,
+       1.5
+      ]
+     ]
+    },
+    "figuren": [
+     {
+      "rolle": "bett",
+      "beine": 1.1,
+      "gesicht": "happy",
+      "weg": [
+       [
+        0,
+        0,
+        7
+       ],
+       [
+        4,
+        0,
+        2
+       ]
+      ],
+      "mitfahrer": {
+       "rolle": "ich",
+       "laune": "shock"
+      }
+     },
+     {
+      "ding": "lampe",
+      "beine": 0.9,
+      "arme": 0.8,
+      "gesicht": "happy",
+      "weg": [
+       [
+        0,
+        -2.6,
+        13
+       ],
+       [
+        4,
+        -2.6,
+        8
+       ]
+      ]
+     },
+     {
+      "ding": "banane",
+      "beine": 0.7,
+      "arme": 0.8,
+      "gesicht": "happy",
+      "weg": [
+       [
+        0,
+        -2.9,
+        5
+       ],
+       [
+        4,
+        -2.9,
+        0
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "text": "Ich hielt die Luft an und tat so, als würde ich schlafen.",
+   "clip": "../clips/moebel/09.mp4",
+   "szene": {
+    "ort": "platz",
+    "seed": 5,
+    "kamera": {
+     "brennweite": 30,
+     "weg": [
+      [
+       0,
+       0.4,
+       -1.6,
+       4.0
+      ],
+      [
+       4.8,
+       0.15,
+       1.35,
+       3.2
+      ]
+     ],
+     "blick": [
+      [
+       0,
+       0,
+       3.4,
+       1.7
+      ],
+      [
+       4.8,
+       0,
+       4.0,
+       2.1
+      ]
+     ]
+    },
+    "figuren": [
+     {
+      "rolle": "bett",
+      "beine": 1.1,
+      "gesicht": "happy",
+      "bei": [
+       0,
+       3.0
+      ],
+      "zittern": 0.02,
+      "mitfahrer": {
+       "rolle": "ich",
+       "laune": "sleep"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "text": "Auf dem Marktplatz warteten sie schon. Hunderte Möbel.",
+   "clip": "../clips/moebel/10.mp4",
+   "szene": {
+    "ort": "platz",
+    "seed": 9,
+    "kamera": {
+     "brennweite": 22,
+     "weg": [
+      [
+       0,
+       -3.5,
+       -8,
+       9.5
+      ],
+      [
+       4,
+       0,
+       -2.2,
+       3.2
+      ]
+     ],
+     "blick": [
+      [
+       0,
+       0,
+       7,
+       0
+      ],
+      [
+       4,
+       0,
+       6,
+       1.4
+      ]
+     ]
+    },
+    "publikum": {
+     "anzahl": 26,
+     "mitte": [
+      0,
+      7
+     ],
+     "radius": [
+      3.4,
+      4.2
+     ],
+     "reihe": 1.5,
+     "winkel": [
+      -125,
+      125
+     ],
+     "dinge": [
+      "sofa",
+      "lampe",
+      "stuhl",
+      "klo",
+      "toaster",
+      "schrank",
+      "tisch",
+      "fernseher",
+      "kuehlschrank"
+     ],
+     "laune": [
+      "neutral",
+      "angry"
+     ]
+    },
+    "figuren": [
+     {
+      "rolle": "bett",
+      "beine": 1.1,
+      "gesicht": "neutral",
+      "bei": [
+       0,
+       5.5
+      ],
+      "mitfahrer": {
+       "rolle": "ich",
+       "laune": "sleep"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "text": "Und in der Mitte stand mein Kühlschrank. Stinksauer.",
+   "clip": "../clips/moebel/11.mp4",
+   "szene": {
+    "ort": "platz",
+    "seed": 9,
+    "kamera": {
+     "brennweite": 26,
+     "weg": [
+      [
+       0,
+       2.8,
+       -3.4,
+       0.7
+      ],
+      [
+       1.6,
+       0.7,
+       -2.4,
+       1.0
+      ],
+      [
+       4,
+       0.1,
+       -0.5,
+       1.6
+      ]
+     ],
+     "blick": [
+      [
+       0,
+       -1.5,
+       5,
+       1.4
+      ],
+      [
+       1.6,
+       0,
+       3.4,
+       1.8
+      ],
+      [
+       4,
+       0,
+       3.4,
+       2.1
+      ]
+     ]
+    },
+    "publikum": {
+     "anzahl": 14,
+     "mitte": [
+      0,
+      4
+     ],
+     "radius": [
+      4.2,
+      5.0
+     ],
+     "reihe": 1.2,
+     "winkel": [
+      -100,
+      100
+     ],
+     "dinge": [
+      "sofa",
+      "lampe",
+      "stuhl",
+      "klo",
+      "toaster",
+      "schrank",
+      "tisch",
+      "fernseher",
+      "kuehlschrank"
+     ],
+     "laune": [
+      "angry",
+      "neutral"
+     ]
+    },
+    "figuren": [
+     {
+      "rolle": "kuehli",
+      "bei": [
+       0,
+       3.2
+      ],
+      "zittern": 0.03
+     }
+    ]
+   }
+  },
+  {
+   "text": "Er brüllte: Jede Nacht macht dieser Mensch mich auf! Guckt rein! Nimmt nichts! Und geht wieder!",
+   "clip": "../clips/moebel/12.mp4",
+   "szene": {
+    "ort": "kueche",
+    "seed": 7,
+    "licht": 130,
+    "kamera": {
+     "brennweite": 25,
+     "weg": [
+      [
+       0,
+       -2.9,
+       -4.2,
+       3.2
+      ],
+      [
+       4,
+       -2.2,
+       -2.6,
+       1.9
+      ],
+      [
+       7.8,
+       -1.2,
+       -1.9,
+       1.7
+      ]
+     ],
+     "blick": [
+      [
+       0,
+       0.7,
+       2.6,
+       1.4
+      ],
+      [
+       4,
+       1.15,
+       2.7,
+       1.45
+      ],
+      [
+       7.8,
+       1.15,
+       2.9,
+       1.5
+      ]
+     ]
+    },
+    "figuren": [
+     {
+      "ding": "kuehlschrank",
+      "bei": [
+       0.8,
+       3.6
+      ],
+      "tuer": [
+       [
+        0,
+        0
+       ],
+       [
+        0.5,
+        0
+       ],
+       [
+        1.1,
+        115
+       ],
+       [
+        2.8,
+        115
+       ],
+       [
+        3.3,
+        0
+       ],
+       [
+        4.0,
+        0
+       ],
+       [
+        4.5,
+        115
+       ],
+       [
+        5.8,
+        115
+       ],
+       [
+        6.3,
+        0
+       ]
+      ]
+     },
+     {
+      "rolle": "ich",
+      "bei": [
+       1.45,
+       1.3
+      ],
+      "richtung": 22,
+      "laune": "neutral",
+      "hose": "#ff4fa8"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Zehnmal pro Nacht! Mir ist kalt!",
+   "clip": "../clips/moebel/13.mp4",
+   "szene": {
+    "ort": "platz",
+    "seed": 9,
+    "kamera": {
+     "brennweite": 28,
+     "weg": [
+      [
+       0,
+       0.6,
+       -1.6,
+       1.2
+      ],
+      [
+       0.7,
+       0.1,
+       -0.2,
+       2.0
+      ],
+      [
+       3,
+       0,
+       0.3,
+       2.1
+      ]
+     ],
+     "blick": [
+      [
+       0,
+       0,
+       3.2,
+       2.0
+      ]
+     ],
+     "handkamera": 0.05
+    },
+    "figuren": [
+     {
+      "rolle": "kuehli",
+      "bei": [
+       0,
+       3.2
+      ],
+      "zittern": 0.06,
+      "spricht": true
+     }
+    ],
+    "publikum": {
+     "anzahl": 10,
+     "mitte": [
+      0,
+      4
+     ],
+     "radius": [
+      4.4,
+      5.0
+     ],
+     "winkel": [
+      -80,
+      80
+     ],
+     "dinge": [
+      "sofa",
+      "lampe",
+      "stuhl",
+      "klo",
+      "toaster",
+      "schrank",
+      "tisch",
+      "fernseher",
+      "kuehlschrank"
+     ],
+     "laune": [
+      "shock",
+      "angry"
+     ]
+    }
+   }
+  },
+  {
+   "text": "Das Sofa rief: In mir liegen Chips von 2019!",
+   "clip": "../clips/moebel/14.mp4",
+   "szene": {
+    "ort": "platz",
+    "seed": 12,
+    "kamera": {
+     "brennweite": 26,
+     "weg": [
+      [
+       0,
+       -2.6,
+       1.0,
+       1.8
+      ],
+      [
+       1.2,
+       -0.3,
+       -2.3,
+       1.7
+      ],
+      [
+       3.9,
+       0.7,
+       -1.3,
+       1.5
+      ]
+     ],
+     "blick": [
+      [
+       0,
+       -2.3,
+       5,
+       1.6
+      ],
+      [
+       1.0,
+       0,
+       3,
+       1.45
+      ]
+     ]
+    },
+    "figuren": [
+     {
+      "ding": "sofa",
+      "bei": [
+       0,
+       3
+      ],
+      "beine": 0.8,
+      "gesicht": "angry",
+      "spricht": true,
+      "zittern": 0.03
+     },
+     {
+      "ding": "stuhl",
+      "rolle": "kevin",
+      "bei": [
+       -2.4,
+       5.2
+      ],
+      "beine": 0.8,
+      "gesicht": "shock"
+     },
+     {
+      "ding": "lampe",
+      "bei": [
+       2.3,
+       5.4
+      ],
+      "beine": 0.8,
+      "gesicht": "shock"
+     }
+    ],
+    "publikum": {
+     "anzahl": 9,
+     "mitte": [
+      0,
+      4
+     ],
+     "radius": [
+      4.6,
+      5.2
+     ],
+     "winkel": [
+      -75,
+      75
+     ],
+     "dinge": [
+      "sofa",
+      "lampe",
+      "stuhl",
+      "klo",
+      "toaster",
+      "schrank",
+      "tisch",
+      "fernseher",
+      "kuehlschrank"
+     ],
+     "laune": [
+      "angry"
+     ]
+    }
+   }
+  },
+  {
+   "text": "Das Klo sagte gar nichts. Es hat mich nur angesehen.",
+   "clip": "../clips/moebel/15.mp4",
+   "szene": {
+    "ort": "platz",
+    "seed": 13,
+    "kamera": {
+     "brennweite": 30,
+     "weg": [
+      [
+       0,
+       0,
+       -1.8,
+       1.3
+      ],
+      [
+       4,
+       0,
+       1.0,
+       1.25
+      ]
+     ],
+     "blick": [
+      [
+       0,
+       0,
+       3.2,
+       1.25
+      ]
+     ]
+    },
+    "figuren": [
+     {
+      "ding": "klo",
+      "bei": [
+       0,
+       3.2
+      ],
+      "beine": 0.8,
+      "gesicht": "neutral"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Dann fiel das Urteil: Ich werde eine Fußmatte.",
+   "clip": "../clips/moebel/16.mp4",
+   "szene": {
+    "ort": "platz",
+    "seed": 14,
+    "kamera": {
+     "brennweite": 27,
+     "weg": [
+      [
+       0,
+       1.6,
+       -3.6,
+       1.4
+      ],
+      [
+       2.0,
+       0.2,
+       -0.4,
+       4.0
+      ],
+      [
+       3.8,
+       0,
+       0.5,
+       3.4
+      ]
+     ],
+     "blick": [
+      [
+       0,
+       0,
+       2.6,
+       1.0
+      ],
+      [
+       2.0,
+       0,
+       2.0,
+       0.1
+      ]
+     ]
+    },
+    "figuren": [
+     {
+      "ding": "matte",
+      "bei": [
+       0,
+       2
+      ],
+      "haare": "#d8562a",
+      "farbe": "#e0b23a",
+      "laune": "shock",
+      "zittern": 0.015
+     },
+     {
+      "ding": "toaster",
+      "bei": [
+       -1.8,
+       3.6
+      ],
+      "beine": 0.6,
+      "gesicht": "happy",
+      "richtung": 215
+     },
+     {
+      "ding": "lampe",
+      "bei": [
+       1.9,
+       3.8
+      ],
+      "beine": 0.6,
+      "gesicht": "happy",
+      "richtung": 150
+     }
+    ]
+   }
+  },
+  {
+   "text": "Und genau da musste ich niesen.",
+   "clip": "../clips/moebel/17.mp4",
+   "szene": {
+    "ort": "platz",
+    "seed": 9,
+    "kamera": {
+     "brennweite": 28,
+     "weg": [
+      [
+       0,
+       0.8,
+       -1.6,
+       3.4
+      ],
+      [
+       0.9,
+       0.25,
+       0.3,
+       3.5
+      ],
+      [
+       1.3,
+       0.2,
+       -1.0,
+       4.0
+      ],
+      [
+       2.6,
+       0.2,
+       -1.4,
+       4.1
+      ]
+     ],
+     "blick": [
+      [
+       0,
+       0,
+       3.4,
+       2.0
+      ]
+     ],
+     "handkamera": 0.05
+    },
+    "figuren": [
+     {
+      "rolle": "bett",
+      "beine": 1.1,
+      "gesicht": "shock",
+      "bei": [
+       0,
+       3
+      ],
+      "mitfahrer": {
+       "rolle": "ich",
+       "laune": "shock",
+       "zahl": "HATSCHI!"
+      }
+     }
+    ],
+    "publikum": {
+     "anzahl": 9,
+     "mitte": [
+      0,
+      4
+     ],
+     "radius": [
+      4.6,
+      5.2
+     ],
+     "winkel": [
+      -75,
+      75
+     ],
+     "dinge": [
+      "sofa",
+      "lampe",
+      "stuhl",
+      "klo",
+      "toaster",
+      "schrank",
+      "tisch",
+      "fernseher",
+      "kuehlschrank"
+     ],
+     "laune": [
+      "shock"
+     ]
+    }
+   }
+  },
+  {
+   "text": "Ich rannte los. Und hinter mir rannte meine komplette Wohnung.",
+   "clip": "../clips/moebel/18.mp4",
+   "szene": {
+    "ort": "strasse",
+    "seed": 15,
+    "kamera": {
+     "brennweite": 24,
+     "weg": [
+      [
+       0,
+       1.8,
+       -3.6,
+       0.8
+      ],
+      [
+       2.4,
+       -1.6,
+       -9.4,
+       1.4
+      ],
+      [
+       4.7,
+       1.2,
+       -15.4,
+       2.8
+      ]
+     ],
+     "blick": [
+      [
+       0,
+       0,
+       3,
+       1.5
+      ],
+      [
+       4.7,
+       0,
+       -7.5,
+       1.4
+      ]
+     ],
+     "handkamera": 0.07
+    },
+    "figuren": [
+     {
+      "rolle": "ich",
+      "pose": "panik",
+      "laune": "shock",
+      "weg": [
+       [
+        0,
+        0,
+        2
+       ],
+       [
+        5,
+        0,
+        -10.5
+       ]
+      ]
+     },
+     {
+      "rolle": "kuehli",
+      "weg": [
+       [
+        0,
+        -0.9,
+        6
+       ],
+       [
+        5,
+        -0.9,
+        -6.8
+       ]
+      ]
+     },
+     {
+      "ding": "sofa",
+      "beine": 0.9,
+      "gesicht": "angry",
+      "weg": [
+       [
+        0,
+        2.0,
+        6.5
+       ],
+       [
+        5,
+        2.0,
+        -6.2
+       ]
+      ]
+     },
+     {
+      "ding": "toaster",
+      "beine": 0.7,
+      "arme": 0.6,
+      "gesicht": "angry",
+      "weg": [
+       [
+        0,
+        0.9,
+        4.6
+       ],
+       [
+        5,
+        0.7,
+        -8
+       ]
+      ]
+     },
+     {
+      "ding": "schrank",
+      "beine": 1.0,
+      "gesicht": "angry",
+      "weg": [
+       [
+        0,
+        -2.8,
+        9
+       ],
+       [
+        5,
+        -2.8,
+        -3.5
+       ]
+      ]
+     },
+     {
+      "ding": "lampe",
+      "beine": 0.9,
+      "arme": 0.8,
+      "gesicht": "angry",
+      "weg": [
+       [
+        0,
+        0.4,
+        10
+       ],
+       [
+        5,
+        0.4,
+        -2.6
+       ]
+      ]
+     },
+     {
+      "ding": "klo",
+      "beine": 0.8,
+      "gesicht": "neutral",
+      "weg": [
+       [
+        0,
+        2.6,
+        11
+       ],
+       [
+        5,
+        2.6,
+        -1.6
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "text": "Dann bin ich gestolpert. Der Kühlschrank stand direkt über mir.",
+   "clip": "../clips/moebel/19.mp4",
+   "szene": {
+    "ort": "strasse",
+    "seed": 16,
+    "kamera": {
+     "brennweite": 24,
+     "weg": [
+      [
+       0,
+       3.0,
+       -3.2,
+       2.0
+      ],
+      [
+       2.4,
+       1.7,
+       -3.0,
+       0.7
+      ],
+      [
+       4.7,
+       1.2,
+       -2.6,
+       0.55
+      ]
+     ],
+     "blick": [
+      [
+       0,
+       0,
+       0.8,
+       0.8
+      ],
+      [
+       2.4,
+       0,
+       2.4,
+       1.9
+      ]
+     ]
+    },
+    "figuren": [
+     {
+      "rolle": "ich",
+      "bei": [
+       0,
+       0.6
+      ],
+      "richtung": 165,
+      "pose": "sit",
+      "laune": "shock"
+     },
+     {
+      "rolle": "kuehli",
+      "groesse": 1.5,
+      "weg": [
+       [
+        0,
+        -0.2,
+        5.5
+       ],
+       [
+        2.5,
+        -0.2,
+        3.0
+       ]
+      ]
+     },
+     {
+      "ding": "sofa",
+      "beine": 0.9,
+      "gesicht": "angry",
+      "bei": [
+       2.7,
+       6
+      ]
+     },
+     {
+      "ding": "schrank",
+      "beine": 1.0,
+      "gesicht": "angry",
+      "bei": [
+       -2.8,
+       6.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "text": "Plötzlich stellte sich jemand dazwischen. Mein Bett.",
+   "clip": "../clips/moebel/20.mp4",
+   "szene": {
+    "ort": "strasse",
+    "seed": 16,
+    "kamera": {
+     "brennweite": 25,
+     "weg": [
+      [
+       0,
+       -2.6,
+       -4.6,
+       1.3
+      ],
+      [
+       3.8,
+       1.8,
+       -4.2,
+       2.0
+      ]
+     ],
+     "blick": [
+      [
+       0,
+       -0.4,
+       2,
+       1.4
+      ],
+      [
+       1.6,
+       0.2,
+       2.6,
+       1.5
+      ]
+     ]
+    },
+    "figuren": [
+     {
+      "rolle": "ich",
+      "bei": [
+       -1.0,
+       -0.2
+      ],
+      "richtung": 200,
+      "pose": "sit",
+      "laune": "shock"
+     },
+     {
+      "rolle": "kuehli",
+      "bei": [
+       0.6,
+       6.4
+      ]
+     },
+     {
+      "rolle": "bett",
+      "beine": 1.1,
+      "gesicht": "angry",
+      "weg": [
+       [
+        0,
+        5.5,
+        3
+       ],
+       [
+        1.6,
+        0.6,
+        3
+       ]
+      ],
+      "richtung": 180
+     },
+     {
+      "ding": "sofa",
+      "beine": 0.9,
+      "gesicht": "shock",
+      "bei": [
+       3.2,
+       7.5
+      ]
+     },
+     {
+      "ding": "lampe",
+      "beine": 0.9,
+      "gesicht": "shock",
+      "bei": [
+       -1.8,
+       7
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "text": "Es sagte: Lasst ihn in Ruhe. Er ist der Einzige, der mich morgens nie verlassen will.",
+   "clip": "../clips/moebel/21.mp4",
+   "szene": {
+    "ort": "strasse",
+    "seed": 16,
+    "kamera": {
+     "brennweite": 28,
+     "weg": [
+      [
+       0,
+       -2.6,
+       -2.2,
+       1.5
+      ],
+      [
+       7,
+       1.6,
+       -1.4,
+       2.6
+      ]
+     ],
+     "blick": [
+      [
+       0,
+       0,
+       3.4,
+       1.6
+      ]
+     ]
+    },
+    "figuren": [
+     {
+      "rolle": "bett",
+      "beine": 1.1,
+      "gesicht": "happy",
+      "spricht": true,
+      "bei": [
+       0,
+       3.0
+      ]
+     },
+     {
+      "rolle": "kuehli",
+      "bei": [
+       -1.9,
+       6.6
+      ]
+     },
+     {
+      "ding": "lampe",
+      "beine": 0.9,
+      "gesicht": "sad",
+      "bei": [
+       2.0,
+       6.6
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "text": "Da wurde es ganz still. Sogar der Kühlschrank hat geweint. Er ist komplett abgetaut.",
+   "clip": "../clips/moebel/22.mp4",
+   "szene": {
+    "ort": "strasse",
+    "seed": 17,
+    "kamera": {
+     "brennweite": 26,
+     "weg": [
+      [
+       0,
+       0.4,
+       -0.6,
+       2.3
+      ],
+      [
+       3.0,
+       0.8,
+       -2.2,
+       1.8
+      ],
+      [
+       6.5,
+       -0.8,
+       -5.2,
+       4.4
+      ]
+     ],
+     "blick": [
+      [
+       0,
+       0,
+       3.2,
+       2.3
+      ],
+      [
+       3.0,
+       0,
+       3.2,
+       1.5
+      ],
+      [
+       6.5,
+       0,
+       4,
+       0.8
+      ]
+     ]
+    },
+    "figuren": [
+     {
+      "rolle": "kuehli",
+      "gesicht": "sad",
+      "bei": [
+       0,
+       3.2
+      ],
+      "zittern": 0.03
+     },
+     {
+      "ding": "pfuetze",
+      "bei": [
+       0,
+       2.9
+      ],
+      "groesse": [
+       [
+        0,
+        0.1
+       ],
+       [
+        5,
+        1.7
+       ]
+      ]
+     },
+     {
+      "ding": "sofa",
+      "beine": 0.8,
+      "gesicht": "sad",
+      "bei": [
+       -2.6,
+       6.5
+      ]
+     },
+     {
+      "ding": "klo",
+      "beine": 0.8,
+      "gesicht": "sad",
+      "bei": [
+       2.0,
+       6
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "text": "Seitdem haben wir einen Deal: Ich öffne ihn nur noch einmal pro Nacht. Und sage Danke.",
+   "clip": "../clips/moebel/23.mp4",
+   "szene": {
+    "ort": "kueche",
+    "seed": 7,
+    "kamera": {
+     "brennweite": 25,
+     "weg": [
+      [
+       0,
+       3.0,
+       -1.6,
+       3.4
+      ],
+      [
+       6.9,
+       -0.9,
+       -3.4,
+       1.7
+      ]
+     ],
+     "blick": [
+      [
+       0,
+       0.2,
+       3,
+       1.4
+      ]
+     ]
+    },
+    "figuren": [
+     {
+      "rolle": "kuehli",
+      "gesicht": "happy",
+      "bei": [
+       1.0,
+       3.0
+      ],
+      "richtung": 165
+     },
+     {
+      "rolle": "ich",
+      "bei": [
+       -1.0,
+       2.7
+      ],
+      "richtung": 190,
+      "pose": "winken",
+      "laune": "happy"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Alles war gut. Bis heute Morgen ein Zettel an der Tür hing.",
+   "clip": "../clips/moebel/24.mp4",
+   "szene": {
+    "ort": "strasse",
+    "zeit": "tag",
+    "seed": 18,
+    "kamera": {
+     "brennweite": 28,
+     "weg": [
+      [
+       0,
+       -1.4,
+       -5.0,
+       1.0
+      ],
+      [
+       5,
+       0.1,
+       0.1,
+       1.75
+      ]
+     ],
+     "blick": [
+      [
+       0,
+       0,
+       3,
+       1.7
+      ]
+     ]
+    },
+    "figuren": [
+     {
+      "ding": "zettel",
+      "text": "WIR MÜSSEN|REDEN.",
+      "bei": [
+       0,
+       2.75
+      ],
+      "hoehe": 0.15
+     },
+     {
+      "ding": "schrank",
+      "farbe": "#7a4a30",
+      "bei": [
+       0,
+       3.6
+      ],
+      "groesse": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "text": "Er war von meinem Haus.",
+   "clip": "../clips/moebel/25.mp4",
+   "szene": {
+    "ort": "strasse",
+    "zeit": "tag",
+    "seed": 18,
+    "kamera": {
+     "brennweite": 22,
+     "weg": [
+      [
+       0,
+       -1.1,
+       -3.6,
+       1.2
+      ],
+      [
+       2.2,
+       0.6,
+       -11,
+       0.9
+      ]
+     ],
+     "blick": [
+      [
+       0,
+       0,
+       4,
+       1.6
+      ],
+      [
+       2.2,
+       0,
+       4,
+       4.3
+      ]
+     ],
+     "handkamera": 0.05
+    },
+    "figuren": [
+     {
+      "ding": "haus",
+      "beine": [
+       [
+        0,
+        0
+       ],
+       [
+        0.7,
+        0
+       ],
+       [
+        2.2,
+        2.4
+       ]
+      ],
+      "beindicke": 0.5,
+      "arme": 1.6,
+      "gesicht": "angry",
+      "gesichtgroesse": 2.6,
+      "bei": [
+       0,
+       5
+      ]
+     },
+     {
+      "rolle": "ich",
+      "bei": [
+       -1.6,
+       -1.2
+      ],
+      "richtung": -10,
+      "laune": "shock",
+      "pose": "panik"
+     }
+    ]
+   }
+  }
+ ]
+}
